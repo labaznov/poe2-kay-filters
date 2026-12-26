@@ -14,6 +14,20 @@
 
 Тир вещи и тир карты считаются отдельно. Переходи на Endgame, когда перестанешь поднимать предметы из Mid. Фильтры не проверяют цены на трейде. Если на одной базе выпадают разные уники, сигнал под корапт стоит воспринимать как подсказку.
 
+## Новые уники в версии 1.0.1
+
+Во всех трёх фильтрах добавлены 17 уникальных баз. Цвета и звуки выбраны по оценкам poe2pricer для Conquerors of Wraeclast на 26 декабря 2026 года. Пороги зафиксированы в фильтре.
+
+| Ориентир | Метка и звук | Какие уники искать |
+| --- | --- | --- |
+| От 1 div | Красный текст на белом, свист Divine | The Gnashing Sash, Hateforge, Death Articulated, Rathpith Globe |
+| От 100 ex до 1 div | Золотая рамка и Jealous | Irongrasp, Crown of Eyes, The Bringer of Rain |
+| От 30 до 100 ex | Коричневая метка и Shiny | Doomfletch, Greymake, Uhtred's Chalice, Mjölner, Andvarius, The Searing Touch, Zalatl's Ire, Nascent Hope, Hand of Wisdom and Action, Thrillsteel |
+
+На Wide Belt, Moulded Mitts, Knight Armour, Torment Club, Gold Ring и Spiral Wraps встречаются разные уники. Проверяй название перед покупкой в Ритуале. Например, у дешёвого пояса на Wide Belt будет тот же свист, что и у The Gnashing Sash.
+
+Если папка Kay уже установлена, заново скачивать звуки для этой версии не нужно.
+
 ## Установка звуков по подписке
 
 1. Нажми на название фильтра в таблице, войди в аккаунт PoE 2 и нажми **Подписаться / Follow**. Если фильтр уже есть в твоём аккаунте, переходи к следующему шагу.

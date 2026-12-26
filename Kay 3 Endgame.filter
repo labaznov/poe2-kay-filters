@@ -1,3 +1,42 @@
+# Begin Kay unique17
+# Conquerors of Wraeclast, 2026-12-26. Shared unique bases can yield cheaper items.
+Show # Divine Orb and above
+    Rarity Unique
+    BaseType == "Wide Belt" "Moulded Mitts" "Ornate Gauntlets" "Sacred Focus"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # 100 Exalted Orbs to under one Divine
+    Rarity Unique
+    BaseType == "Knight Armour" "Vermeil Circlet" "Decorated Helm"
+    SetFontSize 45
+    SetTextColor 255 245 184 255
+    SetBorderColor 255 200 65 255
+    SetBackgroundColor 99 40 4 255
+    PlayEffect Yellow
+    MinimapIcon 0 Yellow Star
+    PlayAlertSound 2 150
+    CustomAlertSoundOptional "Kay\Jealous.mp3" 188
+
+Show # 30 to under 100 Exalted Orbs
+    Rarity Unique
+    BaseType == "Composite Bow" "Brimmed Helm" "Transcendent Mana Flask" "Torment Club" "Gold Ring" "Pyrophyte Staff" "Condemned Talisman" "Thawing Charm" "Spiral Wraps" "Spired Greathelm"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 188 96 37 255
+    PlayEffect Brown
+    MinimapIcon 0 Brown Star
+    PlayAlertSound 10 62
+    CustomAlertSoundOptional "Kay\Shiny.mp3" 135
+
+# End Kay unique17
+
 #===============================================================================================================
 # NeverSink's Indepth Loot Filter - for Path of Exile 2
 #===============================================================================================================
