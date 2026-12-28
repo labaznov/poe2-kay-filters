@@ -1,9 +1,8 @@
-# Begin Kay Chaos Orb 2.0.1
+# Begin Kay Chaos Orb 2.0.2
 Show
     AreaLevel >= 75
     Class == "Stackable Currency"
     BaseType == "Chaos Orb"
-    StackSize >= 2
     SetFontSize 45
     SetTextColor 0 0 0 255
     SetBorderColor 0 0 0 255
@@ -14,20 +13,867 @@ Show
     CustomAlertSoundOptional "Kay\Chaaaaos.mp3" 206
 
 Show
-    AreaLevel >= 75
+    AreaLevel < 75
     Class == "Stackable Currency"
     BaseType == "Chaos Orb"
-    StackSize = 1
-    SetFontSize 45
-    SetTextColor 0 0 0 255
-    SetBorderColor 0 0 0 255
-    SetBackgroundColor 245 139 87 255
-    PlayEffect White
-    MinimapIcon 1 Yellow Circle
-    PlayAlertSound 2 82
-    CustomAlertSoundOptional "Kay\Kyuuu - chaos orb.mp3" 190
+    SetFontSize 44
+    SetTextColor 0 0 0
+    SetBackgroundColor 255 206 100
+    SetBorderColor 255 255 255
+    MinimapIcon 1 Orange Diamond
+    PlayEffect Orange
+    PlayAlertSound 11 180
+    CustomAlertSoundOptional "Kay\Chaaaaos.mp3" 206
 
 # End Kay Chaos Orb
+
+# Begin Kay Rare Jewels 2.0.2
+Hide
+    AreaLevel >= 79
+    Class == "Jewels"
+    Rarity Rare
+    Identified False
+    DisableDropSound True
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald" "Ruby" "Sapphire" "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    TwiceCorrupted True
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 111
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Marshalling" "of Gripping" "of Orchestration"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Annihilation" "of Potency" "of Unmaking" "of Annihilating"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Annihilation" "of Deadliness" "of Demolishing" "of Potency" "of Hunting"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show
+    AreaLevel >= 79
+    BaseType == "Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Marshalling" "of Gripping"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald" "Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Annihilation" "of Deadliness" "of Demolishing" "of Potency"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=1 "of Annihilation" "of Deadliness" "of Demolishing" "of Potency" "of Marshalling" "of Gripping" "of Hunting" "of Unmaking" "of Annihilating" "of Orchestration"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Ruby"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "Acrimonious" "Haemorrhaging"
+    SetFontSize 42
+    SetTextColor 255 240 125
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    MinimapIcon 1 Yellow Diamond
+    PlayEffect Yellow Temp
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "Acrimonious" "Haemorrhaging"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "Acrimonious" "Haemorrhaging"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "Acrimonious" "Venomous"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "Acrimonious" "Venomous"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald" "Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Annihilation" "of Potency" "of Unmaking" "of Annihilating"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald" "Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Annihilation" "of Deadliness" "of Demolishing" "of Potency" "of Hunting"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Marshalling" "of Gripping" "of Orchestration"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Alacrity" "of Spearing"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Alacrity" "of Spearing"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=2 "of Unmaking" "of Annihilating" "of Annihilation" "of Potency"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=2 "of Deadliness" "of Demolishing"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=2 "Grand" "Greater" "of Potency"
+    HasExplicitMod >=1 "Combat" "Prismatic" "Slaying" "Monk's" "Archer's" "Spearheaded" "Bolting" "Perforating" "Shimmering" "Mystic"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=1 "Grand" "Greater" "of Supremacy"
+    HasExplicitMod >=1 "of Annihilation" "of Annihilating" "of Unmaking" "of Potency"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=1 "of Deadliness" "of Demolishing"
+    HasExplicitMod >=1 "Grand" "Greater" "of Supremacy"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=1 "of Unmaking" "of Annihilating" "of Annihilation" "of Potency"
+    HasExplicitMod >=2 "Prismatic" "Shimmering" "Mystic" "of Enchanting" "Acrimonious"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=3 "Prismatic" "Shimmering" "Mystic" "of Enchanting" "Acrimonious"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=2 "Authoritative" "of Orchestration" "of Marshalling" "of Gripping"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald" "Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=3 "Acrimonious" "Rancorous" "of Ailing" "of Suffusion" "of Decrepifying"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=2 "Combat" "of Alacrity" "of Speed" "Slaying"
+    HasExplicitMod >=1 "of Deadliness" "of Demolishing" "Acrimonious"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=3 "Combat" "of Alacrity" "of Speed" "Slaying" "Acrimonious"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=2 "Combat" "of Alacrity" "of Speed" "Slaying" "Monk's" "of Sequencing" "Acrimonious" "Jolting"
+    HasExplicitMod >=1 "of Deadliness" "of Demolishing"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=3 "Combat" "of Alacrity" "of Speed" "Slaying" "Monk's" "of Sequencing" "Acrimonious" "Jolting"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=2 "of Deadliness" "of Hunting"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=2 "Combat" "of Alacrity" "of Speed" "Slaying" "Spearheaded" "of Spearing" "Archer's" "Acrimonious" "Jolting"
+    HasExplicitMod >=1 "of Deadliness" "of Demolishing" "of Hunting"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=3 "Combat" "of Alacrity" "of Speed" "Slaying" "Spearheaded" "of Spearing" "Archer's" "Jolting" "Acrimonious"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=2 "Combat" "of Alacrity" "of Speed" "Slaying" "Bolting" "Archer's" "of Rapidity" "Acrimonious" "Rancorous"
+    HasExplicitMod >=1 "of Deadliness" "of Demolishing"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=3 "Combat" "of Alacrity" "of Speed" "Slaying" "Bolting" "Archer's" "of Rapidity" "Acrimonious" "Rancorous"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=2 "Combat" "of Alacrity" "of Speed" "Slaying" "Perforating" "Archer's" "Fletching" "of Nocking" "Acrimonious" "Rancorous"
+    HasExplicitMod >=1 "of Deadliness" "of Demolishing"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=3 "Combat" "of Alacrity" "of Speed" "Slaying" "Perforating" "Archer's" "Fletching" "of Nocking" "Acrimonious" "Rancorous"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=1 "Grand" "Greater" "of Supremacy"
+    HasExplicitMod >=1 "of Orchestration" "of Marshalling" "of Gripping"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=1 "Grand" "Greater" "of Potency"
+    HasExplicitMod >=2 "Combat" "Prismatic" "Slaying" "Archer's" "Spearheaded"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=2 "Grand" "Greater" "of Supremacy" "of Potency"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=1 "of Deadliness" "of Demolishing"
+    HasExplicitMod >=2 "Combat" "of Alacrity" "Prismatic" "of Speed" "Slaying" "Monk's" "of Sequencing" "Acrimonious"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=1 "of Deadliness" "of Demolishing"
+    HasExplicitMod >=2 "Combat" "of Alacrity" "Prismatic" "of Speed" "Slaying" "Archer's" "Spearheaded" "of Spearing" "of Hunting" "Acrimonious"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=1 "of Deadliness" "of Demolishing"
+    HasExplicitMod >=2 "Combat" "of Alacrity" "Prismatic" "of Speed" "Slaying" "Bolting" "Archer's" "of Rapidity" "Acrimonious" "Rancorous"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=1 "of Deadliness" "of Demolishing"
+    HasExplicitMod >=2 "Combat" "of Alacrity" "Prismatic" "of Speed" "Slaying" "Perforating" "Archer's" "Fletching" "of Nocking" "Acrimonious"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=1 "Grand" "Greater" "of Potency"
+    HasExplicitMod >=2 "Combat" "Prismatic" "Slaying" "Bolting" "Archer's"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=1 "Grand" "Greater" "of Supremacy" "of Potency"
+    HasExplicitMod >=2 "Combat" "Prismatic" "Slaying" "Monk's"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    HasExplicitMod >=1 "Grand"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Annihilation" "of Deadliness" "of Demolishing" "of Potency" "of Marshalling" "of Gripping" "of Hunting" "of Unmaking" "of Annihilating" "of Orchestration" "of Ailing" "of Enduring" "Resonating" "of Alacrity" "of Haemophilia" "of Blinding" "of Nocking" "of Sequencing" "of Enchanting" "of Chaining" "of the Woodland" "of the Thicker" "of Frost" "of Chronomancy" "of Reloading" "of Rapidity" "of Continuation" "of Mind" "of Suffusion" "of Dazing" "of Diminishing" "of Suffering" "of Generation" "of Decrepifying" "of Gathering" "of Prolonging" "of Forking" "of Freezing" "of Snowbreathing" "of Ignition" "of Lengthening" "of Fending" "of Sacrifice" "of Recovery" "of Pathfinding" "of Fountains" "of Frenzy" "of Success" "of Infusion" "of Regeneration" "of Thumping" "of Quenching" "of Thirsting" "of Osmosis" "of Energy" "of Targeting" "of Tracking" "of Righteousness" "of Confidence" "of Acclimatisation" "of Speed" "of Offering" "of Piercing" "of Pinning" "of Poisoning" "of Infection" "of Glaciers" "of Raging" "of Retribution" "of Shocking" "of Paralyzing" "of Hastening" "of Spearing" "of Stunning" "of Withstanding" "of Barriers" "of Inuring" "of Stoutness" "of Ancestry" "of Rallying" "of Lungs" "of Unsettling" "of Biding" "of Valour" "of Inspiring"
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Emerald" "Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Annihilation" "of Deadliness" "of Demolishing" "of Potency" "of Marshalling" "of Gripping" "of Hunting" "of Unmaking" "of Annihilating" "of Ailing" "of Enduring" "Resonating" "of Alacrity" "of Blinding" "of Haemophilia" "of Nocking" "of Sequencing" "of the Wild" "of Enchanting" "of Chaining" "of the Thicker" "of the Woodland" "of Frost" "of Chronomancy" "of Reloading" "of Rapidity" "of Chanting" "of Continuation" "of Mind" "of Suffusion" "of Dazing" "of Diminishing" "of Suffering" "of Generation" "of Decrepifying" "of Gathering" "of Prolonging" "of Forking" "of Freezing" "of Snowbreathing" "of Ignition" "of Lengthening" "of Fending" "of Sacrifice" "of Recovery" "of Pathfinding" "of Fountains" "of Frenzy" "of Success" "of Infusion" "of Regeneration" "of Thumping" "of Quenching" "of Thirsting" "of Osmosis" "of Energy" "of Targeting" "of Tracking" "of the Kraken" "of the Phoenix" "of the Leviathan" "of Orchestration" "of Righteousness" "of Confidence" "of Acclimatisation" "of Speed" "of Offering" "of Piercing" "of Pinning" "of Poisoning" "of Infection" "of Glaciers" "of Raging" "of Retribution" "of Shocking" "of Paralyzing" "of Hastening" "of Spearing" "of Stunning" "of Withstanding" "of Barriers" "of Inuring" "of Stoutness" "of Ancestry" "of Rallying" "of Lungs" "of Unsettling" "of Biding" "of Valour" "of Inspiring"
+    DisableDropSound True
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=1 "of Annihilation" "of Deadliness" "of Demolishing" "of Potency" "of Marshalling" "of Gripping" "of Hunting" "of Unmaking" "of Annihilating" "of Orchestration"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+Show
+    AreaLevel >= 79
+    BaseType == "Emerald" "Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    Identified True
+    Corrupted False
+    HasExplicitMod >=1 "of Annihilation" "of Deadliness" "of Demolishing" "of Potency" "of Marshalling" "of Gripping" "of Hunting" "of Unmaking" "of Annihilating"
+    SetFontSize 42
+    SetTextColor 220 220 0
+    SetBorderColor 220 220 0
+    SetBackgroundColor 75 75 0
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+    PlayAlertSound 2 82
+    CustomAlertSoundOptional "Kay\Yoink.mp3" 141
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Emerald" "Ruby" "Sapphire"
+    Class == "Jewels"
+    Rarity Rare
+    DisableDropSound True
+
+# End Kay Rare Jewels
 
 # Kay Endgame Strict 2.0.0 | T15+ | Conquerors of Wraeclast | 2026-12-29
 # Fixed prices, 3 ex single or 5 ex stack. Explicit thresholds take priority.
