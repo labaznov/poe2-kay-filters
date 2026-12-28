@@ -1,3 +1,276 @@
+# Kay Endgame Strict 2.0.0 | T15+ | Conquerors of Wraeclast | 2026-12-29
+# Fixed prices, 3 ex single or 5 ex stack. Explicit thresholds take priority.
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Lesser Jeweller's Orb"
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Essence of Enhancement" "Essence of Sorcery" "Essence of the Infinite" "Glassblower's Bauble" "Perfect Essence of Alacrity" "Uhtred's Crest of the Chalice"
+    StackSize < 2
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Ancient Liquid Disgust" "Ancient Liquid Envy" "Ancient Liquid Paranoia" "Arcanist's Etcher" "Armourer's Scrap" "Blacksmith's Whetstone" "Essence of Ice" "Exalted Orb" "Exceptional Verisium" "Greater Essence of Abrasion" "Greater Essence of Command" "Greater Essence of Seeking" "Greater Jeweller's Orb" "Greater Regal Orb" "Lesser Essence of Electricity" "Lesser Essence of Grounding" "Lesser Essence of Sorcery" "Lesser Essence of the Infinite" "Perfect Essence of Seeking" "Thaumaturgic Flux (Level 19)"
+    StackSize < 3
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Chance Shard" "Diluted Liquid Greed" "Greater Essence of Insulation" "Greater Essence of Thawing" "Perfect Essence of Ruin"
+    StackSize < 4
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Ancient Diluted Liquid Guilt" "Artificer's Orb" "Essence of Alacrity" "Essence of Electricity" "Essence of Flames" "Greater Essence of Grounding" "Lesser Essence of Battle" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Orb of Alchemy" "Perfect Essence of Sorcery" "Thaumaturgic Flux (Level 17)" "Venerable Starlit Ore"
+    StackSize < 5
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Breach Splinter" "Essence of Battle" "Essence of the Mind" "Lesser Essence of Flames" "Lesser Essence of Ice" "Regal Orb" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 18)"
+    StackSize < 6
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Greater Essence of the Infinite" "Lesser Essence of Insulation" "Vaal Arcanist's Infuser"
+    StackSize < 7
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Diluted Liquid Guilt" "Perfect Essence of the Body" "Vorana's Crest of the Scythe"
+    StackSize < 8
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Ancient Diluted Liquid Greed" "Greater Essence of Alacrity" "Greater Essence of Electricity" "Greater Essence of Sorcery" "Lesser Essence of Alacrity"
+    StackSize < 9
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Lesser Essence of Enhancement" "Perfect Essence of Thawing"
+    StackSize < 10
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Lesser Essence of the Mind"
+    StackSize < 11
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Greater Essence of Enhancement" "Perfect Essence of Insulation"
+    StackSize < 12
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Greater Essence of the Body"
+    StackSize < 14
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Orb of Transmutation"
+    StackSize < 19
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Diluted Liquid Ire"
+    StackSize < 20
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Greater Essence of Ice"
+    StackSize < 23
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Medved's Crest of the Circle"
+    StackSize < 25
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Greater Essence of Flames"
+    StackSize < 28
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Greater Essence of the Mind"
+    StackSize < 34
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Greater Essence of Battle"
+    StackSize < 36
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Verisium"
+    StackSize < 300
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    BaseType == "Gold"
+    StackSize < 1000
+    DisableDropSound True
+
+# Reprice previously hidden essences and Vaal Siphoner after the stack checks.
+Show
+    AreaLevel >= 79
+    BaseType == "Essence of Abrasion" "Essence of Opulence"
+    Class == "Stackable Currency"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 245 105 90 255
+    PlayEffect Red
+    MinimapIcon 0 Red Circle
+    PlayAlertSound 11 102
+
+Show
+    AreaLevel >= 79
+    BaseType == "Essence of Command" "Essence of Grounding" "Essence of Haste" "Essence of Ruin" "Essence of Seeking" "Essence of the Body" "Lesser Essence of Abrasion" "Lesser Essence of Haste" "Lesser Essence of Opulence" "Lesser Essence of Ruin" "Perfect Essence of Grounding" "Vaal Siphoner"
+    Class == "Stackable Currency"
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 139 87 255
+    PlayEffect White
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 82
+
+Show
+    AreaLevel >= 79
+    BaseType == "Essence of Alacrity" "Essence of Battle" "Essence of Electricity" "Essence of Enhancement" "Essence of Flames" "Essence of Ice" "Essence of Insulation" "Essence of Sorcery" "Essence of Thawing" "Essence of the Infinite" "Essence of the Mind" "Lesser Essence of Alacrity" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Ice" "Lesser Essence of Insulation"
+    Class == "Stackable Currency"
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+    PlayEffect White Temp
+    MinimapIcon 2 White Circle
+
+Show
+    AreaLevel >= 79
+    BaseType == "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Essence of the Mind" "Perfect Essence of Electricity" "Perfect Essence of Flames"
+    Class == "Stackable Currency"
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+    PlayEffect White Temp
+    MinimapIcon 2 White Circle
+
+# Extra unique bases, same gold star and Kay voice as the trade list.
+Show
+    AreaLevel >= 79
+    BaseType == "Fine Bracers" "Ultimate Life Flask"
+    Rarity Unique
+    SetFontSize 45
+    SetTextColor 255 245 184 255
+    SetBorderColor 255 200 65 255
+    SetBackgroundColor 99 40 4 255
+    MinimapIcon 0 Yellow Star
+    PlayEffect Yellow
+    PlayAlertSound 6 150
+    CustomAlertSoundOptional "Kay\Jealous.mp3" 188
+
+# Preserve strong identified rolls before the magic jewel catch-all.
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Diamond" "Time-Lost Sapphire"
+    Rarity Magic
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Marshalling" "of Gripping" "of Orchestration"
+    Class == "Jewels"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Diamond" "Time-Lost Emerald" "Time-Lost Sapphire"
+    Rarity Magic
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Annihilation" "of Potency" "of Unmaking" "of Annihilating"
+    Class == "Jewels"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Diamond" "Time-Lost Emerald" "Time-Lost Sapphire"
+    Rarity Magic
+    Identified True
+    Corrupted False
+    HasExplicitMod >=2 "of Annihilation" "of Deadliness" "of Demolishing" "of Potency" "of Hunting"
+    Class == "Jewels"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Diamond"
+    Rarity Magic
+    Class == "Jewels"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayAlertSound 3 300
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+
+Show
+    AreaLevel >= 79
+    BaseType == "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
+    Rarity Magic
+    Class == "Jewels"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    PlayEffect Blue
+    MinimapIcon 0 Blue Diamond
+    PlayAlertSound 3 123
+    CustomAlertSoundOptional "Kay\Yattah.mp3" 128
+
+# End Kay Endgame Strict
+
 # Begin Kay unique17
 # Conquerors of Wraeclast, 2026-12-26. Shared unique bases can yield cheaper items.
 Show # Divine Orb and above
@@ -271,6 +544,2143 @@ Hide # %H3 $type->gold $tier->any !gold_pilesmall
 	SetTextColor 180 180 180
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 20 20 0 180
+
+# Begin Kay single3
+# Conquerors of Wraeclast, POE2WAY 2026-12-18 08:00 UTC. Singles below 3 ex only.
+# Keep existing stack alerts. T15 exclusions leave high quality and extra sockets to Kay.
+
+Hide
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Ancient Diluted Liquid Ire" "Arcanist's Etcher" "Armourer's Scrap" "Artificer's Orb" "Artificer's Shard" "Blacksmith's Whetstone" "Breach Splinter" "Carapace Catalyst" "Chance Shard" "Crimson Iron" "Diluted Liquid Guilt" "Diluted Liquid Ire" "Essence of Alacrity" "Essence of Electricity" "Essence of Enhancement" "Essence of the Mind" "Exalted Orb" "Exceptional Verisium" "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames"
+    StackSize = 1
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Greater Essence of Ice" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Essence of the Mind" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Greater Regal Orb" "Lesser Essence of Battle" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Essence of the Mind" "Lesser Jeweller's Orb" "Medved's Crest of the Circle" "Neural Catalyst" "Orb of Alchemy"
+    StackSize = 1
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Orb of Augmentation" "Orb of Transmutation" "Perfect Essence of Alacrity" "Perfect Essence of Electricity" "Perfect Essence of Flames" "Perfect Essence of Grounding" "Perfect Essence of Insulation" "Perfect Essence of Thawing" "Perfect Essence of the Body" "Refined Uul-Netol's Catalyst" "Regal Orb" "Regal Shard" "Scarlet Hide" "Scroll of Wisdom" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)" "Transmutation Shard" "Vaal Siphoner" "Venerable Starlit Ore" "Verisium" "Vorana's Crest of the Scythe"
+    StackSize = 1
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 75
+    Class == "Omen"
+    BaseType == "Omen of Gambling" "Omen of Refreshment" "Omen of the Liege" "Omen of the Sovereign"
+    StackSize = 1
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 75
+    Class == "Augment"
+    BaseType == "Ancient Rune of Animosity" "Ancient Rune of Blades" "Ancient Rune of Control" "Ancient Rune of Decay" "Ancient Rune of Detonation" "Ancient Rune of Discovery" "Ancient Rune of Mechanism" "Ancient Rune of Prowess" "Desert Rune" "Glacial Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Inspiration Rune" "Greater Mind Rune" "Greater Rebirth Rune" "Greater Stone Rune" "Greater Storm Rune" "Lesser Desert Rune" "Lesser Glacial Rune" "Lesser Inspiration Rune" "Lesser Mind Rune" "Lesser Resolve Rune" "Lesser Stone Rune" "Lesser Storm Rune"
+    StackSize = 1
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 75
+    Class == "Augment"
+    BaseType == "Mind Rune" "Rune of Confrontation" "Rune of Vital Flame" "Stag Idol" "Warding Rune of Courage" "Warding Rune of Desperation" "Warding Rune of Glancing" "Warding Rune of Obsession" "Warding Rune of Stability" "Warding Rune of Symbiosis"
+    StackSize = 1
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    Class == "Quarterstaves" "Talismans" "Two Hand Maces"
+    Rarity Magic Rare
+    Identified False
+    Quality < 24
+    Sockets < 3
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    Class == "Spears" "One Hand Swords" "Bucklers"
+    Rarity Magic Rare
+    Identified False
+    Quality < 24
+    Sockets < 2
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    Class == "Boots"
+    Rarity Magic Rare
+    Identified False
+    ItemLevel <= 81
+    Quality < 24
+    Sockets < 2
+    DisableDropSound True
+
+Hide
+    AreaLevel >= 79
+    Class == "One Hand Maces"
+    Rarity Magic Rare
+    Identified False
+    ItemLevel <= 80
+    Quality < 24
+    Sockets < 2
+    DisableDropSound True
+
+# End Kay single3
+
+Hide # Kay small Verisium
+    AreaLevel >= 65
+    BaseType == "Verisium"
+    StackSize < 15
+    DisableDropSound True
+
+# Begin Kay endgamus
+# Ckaiba9 - MNqaRoC0, 1.0.1a, 2026-12-18. Currency only. Numbers reference the original GGG lines.
+# The single Exalted Orb exception takes priority over all stack and currency rules.
+
+Hide # Kay only
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Exalted Orb"
+    StackSize = 1
+    DisableDropSound True
+
+Show # endgamus 6076
+    AreaLevel >= 75
+    BaseType == "Bloodvial of Komaki" "Bloodvial of Sevira" "Eternal Gold" "Sovereign Iron" "Undying Hide" "Auric Gold"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 300
+
+Show # endgamus 6086
+    AreaLevel >= 75
+    BaseType == "Bloodvial of Eldra" "Bloodvial of Rithva" "Mark of Silas" "Sanguine Iron"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 245 105 90 255
+    PlayEffect Red
+    MinimapIcon 0 Red Circle
+    PlayAlertSound 11 102
+
+Show # endgamus 6096
+    AreaLevel >= 75
+    BaseType == "Incurable Hide"
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 105 90 255
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 82
+
+Show # endgamus 6106
+    AreaLevel >= 75
+    BaseType == "Crimson Iron" "Sanguar Oil" "Raw Bloodstone" "Vermilion Gold"
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+    PlayEffect White Temp
+    MinimapIcon 2 White Circle
+
+Show # endgamus 6115
+    AreaLevel >= 75
+    BaseType == "Sanguar Resin" "Sanguar Thread" "Scarlet Hide"
+    SetFontSize 40
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 210 178 135 255
+
+Show # endgamus 6144
+    AreaLevel >= 75
+    BaseType == "Verisium"
+    StackSize >= 999
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 139 87 255
+    PlayEffect White
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 82
+
+Show # endgamus 6155
+    AreaLevel >= 75
+    BaseType == "Verisium"
+    StackSize >= 50
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+    PlayEffect White Temp
+    MinimapIcon 2 White Circle
+    PlayAlertSound 2 87
+
+Show # endgamus 6166
+    AreaLevel >= 75
+    BaseType == "Verisium"
+    StackSize >= 15
+    SetFontSize 40
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 210 178 135 255
+
+Show # endgamus 6174
+    AreaLevel >= 75
+    BaseType == "Verisium"
+    SetFontSize 35
+
+Show # endgamus 7307
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Altered Collarbone" "Ancient Collarbone" "Ancient Rib" "Perfect Chaos Orb" "Perfect Exalted Orb" "Vaal Cultivation Orb"
+    StackSize >= 2
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 145
+
+Show # endgamus 7320
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Greater Orb of Augmentation" "Orb of Augmentation" "Orb of Transmutation"
+    AreaLevel <= 77
+    SetFontSize 42
+    SetTextColor 220 175 132
+    SetBorderColor 220 175 132
+
+Show # endgamus 7330
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Orb of Transmutation" "Arcanist's Etcher" "Artificer's Orb" "Blacksmith's Whetstone" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Medved's Crest of the Circle" "Regal Orb" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)" "Vaal Orb" "Exceptional Verisium" "Vorana's Crest of the Scythe" "Exalted Orb"
+    StackSize >= 6
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 139 87 255
+    PlayEffect White
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 82
+
+Show # endgamus 7343
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Armourer's Scrap" "Expansive Alloy" "Glassblower's Bauble" "Orb of Alchemy" "Runic Alloy" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 18)" "Adaptive Alloy" "Ancient Infuser" "Gemcutter's Prism" "Greater Regal Orb" "Mystic Alloy" "Prismatic Alloy" "Shattered Triskelion" "Swift Alloy" "Uhtred's Crest of the Chalice" "Warding Starlit Ore" "Kopec's Orb of Sacrifice" "Olroth's Crest of the Sun" "Preserved Jawbone" "Chance Shard" "Cyclonic Alloy" "Thaumaturgic Flux (Level 19)"
+    StackSize >= 2
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 139 87 255
+    PlayEffect White
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 82
+
+Show # endgamus 7356
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Orb of Transmutation" "Arcanist's Etcher" "Artificer's Orb" "Blacksmith's Whetstone" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Medved's Crest of the Circle" "Regal Orb" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)" "Vaal Orb" "Exceptional Verisium" "Vorana's Crest of the Scythe" "Exalted Orb"
+    StackSize >= 2
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+    PlayEffect White Temp
+    MinimapIcon 2 White Circle
+
+Show # endgamus 7422
+    AreaLevel >= 75
+    Class == "Stackable Currency" "Incubators"
+    BaseType == "Gnawed Rib" "Gnawed Collarbone" "Gnawed Jawbone" "Vaal Arcanist's Infuser" "Thaumaturgic Flux (Level 12)" "Thaumaturgic Flux (Level 11)" "Thaumaturgic Flux (Level 7)" "Venerable Starlit Ore" "Thaumaturgic Flux (Level 9)" "Thaumaturgic Flux (Level 5)" "Yugul's Orb of Sacrifice" "Yaomac's Orb of Sacrifice" "Thaumaturgic Flux (Level 8)" "Thaumaturgic Flux (Level 6)" "Thaumaturgic Flux (Level 4)" "Thaumaturgic Flux (Level 3)" "Thaumaturgic Flux (Level 2)" "Thaumaturgic Flux (Level 14)" "Thaumaturgic Flux (Level 10)" "Thaumaturgic Flux (Level 1)" "Protective Alloy" "Revered Starlit Ore" "Starlit Ore" "Exceptional Verisium"
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+
+Show # endgamus 7431
+    AreaLevel >= 75
+    Class == "Stackable Currency" "Incubators"
+    BaseType == "Divine Orb"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # endgamus 7443
+    AreaLevel >= 75
+    Class == "Stackable Currency" "Incubators"
+    BaseType == "Mirror of Kalandra" "Hinekora's Lock"
+    SetFontSize 45
+    SetTextColor 0 0 255 255
+    SetBorderColor 0 0 255 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound ShMirror 300
+
+Show # endgamus 7455
+    AreaLevel >= 75
+    Class == "Stackable Currency" "Incubators"
+    BaseType == "Exalted Orb"
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+    PlayEffect White Temp
+    MinimapIcon 2 White Circle
+
+Show # endgamus 7465
+    AreaLevel >= 75
+    Class == "Incubators" "Stackable Currency"
+    BaseType == "Albino Rhoa Feather" "Ancient Collarbone" "Ancient Jawbone" "Ancient Rib" "Perfect Chaos Orb" "Perfect Exalted Orb" "Perfect Flux" "Fracturing Orb"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # endgamus 7476
+    AreaLevel >= 75
+    Class == "Incubators" "Stackable Currency"
+    BaseType == "Altered Collarbone" "Crystallised Corruption" "Orb of Extraction" "Vaal Catalysing Infuser" "Perfect Jeweller's Orb" "Vaal Cultivation Orb"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 245 105 90 255
+    PlayEffect Red
+    MinimapIcon 0 Red Circle
+    PlayAlertSound 11 102
+
+Show # endgamus 7487
+    AreaLevel >= 75
+    Class == "Incubators" "Stackable Currency"
+    BaseType == "Core Destabiliser" "Orb of Chance" "Perfect Orb of Augmentation" "Perfect Orb of Transmutation" "Architect's Orb" "Celestial Alloy" "Greater Chaos Orb" "Kamasa's Orb of Sacrifice" "Orb of Annulment" "Perfect Regal Orb" "Preserved Collarbone" "Preserved Cranium" "Sovereign Alloy" "The Runebinder's Alloy" "The Runefather's Alloy" "Transcendent Alloy" "Vaal Armourer's Infuser" "Vaal Blacksmith's Infuser" "Void Flux"
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 105 90 255
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 82
+
+Show # endgamus 7498
+    AreaLevel >= 75
+    Class == "Incubators" "Stackable Currency"
+    BaseType == "Greater Exalted Orb" "Ancient Infuser" "Blazing Flux" "Chilling Flux" "Crackling Flux" "Cryptic Key" "Liquid Verisium" "Preserved Rib" "Thaumaturgic Flux (Level 20)" "Veridical Starlit Ore" "Chaos Orb"
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 139 87 255
+    PlayEffect White
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 82
+
+Show # endgamus 7509
+    AreaLevel >= 75
+    Class == "Incubators" "Stackable Currency"
+    BaseType == "Armourer's Scrap" "Chance Shard" "Expansive Alloy" "Glassblower's Bauble" "Runic Alloy" "Thaumaturgic Flux (Level 15)" "Adaptive Alloy" "Gemcutter's Prism" "Greater Jeweller's Orb" "Greater Regal Orb" "Kopec's Orb of Sacrifice" "Mystic Alloy" "Olroth's Crest of the Sun" "Preserved Jawbone" "Prismatic Alloy" "Shattered Triskelion" "Swift Alloy" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 19)" "Uhtred's Crest of the Chalice" "Warding Starlit Ore"
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+    PlayEffect White Temp
+    MinimapIcon 2 White Circle
+
+Show # endgamus 7519
+    AreaLevel >= 75
+    Class == "Incubators" "Stackable Currency"
+    BaseType == "Orb of Transmutation" "Arcanist's Etcher" "Artificer's Orb" "Blacksmith's Whetstone" "Cyclonic Alloy" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Medved's Crest of the Circle" "Orb of Alchemy" "Regal Orb" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 18)" "Vaal Orb" "Vorana's Crest of the Scythe"
+    SetFontSize 40
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 210 178 135 255
+
+Show # endgamus 7527
+    AreaLevel >= 75
+    Class == "Incubators" "Stackable Currency"
+    BaseType == "Vaal Siphoner" "Lesser Jeweller's Orb"
+    SetFontSize 35
+
+Hide # endgamus 7532
+    AreaLevel >= 75
+    Class == "Incubators" "Stackable Currency"
+    BaseType == "Alchemy Shard" "Artificer's Shard" "Regal Shard" "Scroll of Wisdom" "Transmutation Shard" "Exotic Coinage" "Order Artifact" "Broken Circle Artifact" "Orb of Augmentation"
+    SetFontSize 18
+
+Show # endgamus 7551
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Concentrated Liquid Isolation" "Concentrated Liquid Fear" "Concentrated Liquid Suffering"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 106
+
+Show # endgamus 7562
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Potent Liquid Ferocity" "Potent Liquid Melancholy"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 245 105 90 255
+    PlayEffect Red
+    MinimapIcon 0 Red Circle
+    PlayAlertSound 11 102
+
+Show # endgamus 7573
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Ancient Concentrated Liquid Isolation" "Liquid Despair" "Liquid Disgust" "Ancient Concentrated Liquid Fear" "Ancient Concentrated Liquid Suffering" "Ancient Potent Liquid Contempt" "Ancient Potent Liquid Ferocity" "Potent Liquid Contempt"
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 105 90 255
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 82
+
+Show # endgamus 7584
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Ancient Liquid Despair" "Ancient Liquid Disgust" "Ancient Potent Liquid Melancholy" "Liquid Paranoia"
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 139 87 255
+    PlayEffect White
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 87
+
+Show # endgamus 7595
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Ancient Diluted Liquid Greed" "Ancient Diluted Liquid Guilt" "Ancient Liquid Paranoia" "Diluted Liquid Greed" "Diluted Liquid Guilt" "Liquid Envy"
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+    PlayEffect White Temp
+    MinimapIcon 2 White Circle
+
+Show # endgamus 7605
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Diluted Liquid Ire" "Ancient Diluted Liquid Ire" "Ancient Liquid Envy"
+    SetFontSize 35
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 210 178 135 255
+
+Show # endgamus 7619
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType "Liquid "
+    SetFontSize 45
+    SetTextColor 0 255 255 255
+    SetBorderColor 0 255 255 255
+    SetBackgroundColor 255 0 255 255
+    PlayEffect Pink
+    MinimapIcon 0 Pink Pentagon
+    PlayAlertSound 3 85
+
+Show # endgamus 7655
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Reaver Catalyst" "Refined Xoph's Catalyst" "Refined Sibilant Catalyst" "Refined Tul's Catalyst"
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 105 90 255
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 87
+
+Show # endgamus 7666
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Chayula's Catalyst" "Esh's Catalyst" "Necrotic Catalyst" "Refined Adaptive Catalyst" "Refined Carapace Catalyst" "Refined Esh's Catalyst" "Sibilant Catalyst" "Tul's Catalyst" "Xoph's Catalyst"
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 139 87 255
+    PlayEffect White
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 82
+
+Show # endgamus 7677
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Neural Catalyst" "Refined Flesh Catalyst" "Refined Necrotic Catalyst" "Refined Neural Catalyst" "Refined Reaver Catalyst" "Skittering Catalyst" "Adaptive Catalyst" "Carapace Catalyst" "Flesh Catalyst" "Uul-Netol's Catalyst" "Refined Chayula's Catalyst" "Refined Skittering Catalyst" "Refined Uul-Netol's Catalyst"
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+    PlayEffect White Temp
+    MinimapIcon 2 White Circle
+
+Show # endgamus 7699
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType "Catalyst"
+    SetFontSize 45
+    SetTextColor 0 255 255 255
+    SetBorderColor 0 255 255 255
+    SetBackgroundColor 255 0 255 255
+    PlayEffect Pink
+    MinimapIcon 0 Pink Pentagon
+    PlayAlertSound 3 85
+
+Show # endgamus 7716
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Essence of Insanity"
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 139 87 255
+    PlayEffect White
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 82
+
+Hide # endgamus 7728
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Essence of Abrasion" "Essence of Alacrity" "Essence of Battle" "Essence of Command" "Essence of Electricity" "Essence of Enhancement" "Essence of Flames" "Essence of Grounding" "Essence of Haste" "Essence of Ice" "Essence of Insulation" "Essence of Opulence" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Body" "Essence of the Infinite" "Essence of the Mind" "Lesser Essence of Abrasion" "Lesser Essence of Alacrity" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Opulence" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Essence of the Mind"
+    SetFontSize 18
+    SetTextColor 240 207 132
+    SetBorderColor 240 207 132
+
+Show # endgamus 7745
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Essence of Hysteria"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 245 105 90 255
+    PlayEffect Red
+    MinimapIcon 0 Red Circle
+    PlayAlertSound 11 102
+
+Show # endgamus 7756
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Greater Essence of Opulence" "Perfect Essence of Battle" "Essence of Horror" "Essence of the Breach"
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 105 90 255
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 82
+
+Show # endgamus 7767
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Greater Essence of Ruin" "Essence of Delirium"
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 139 87 255
+    PlayEffect White
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 82
+
+Show # endgamus 7778
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Essence of the Abyss" "Greater Essence of Abrasion" "Greater Essence of Command" "Greater Essence of Grounding" "Greater Essence of Haste" "Greater Essence of Insulation" "Greater Essence of Thawing" "Perfect Essence of Abrasion" "Perfect Essence of Command" "Perfect Essence of Enhancement" "Perfect Essence of Haste" "Perfect Essence of Ice" "Perfect Essence of Opulence" "Perfect Essence of Ruin" "Perfect Essence of Seeking" "Perfect Essence of Sorcery" "Perfect Essence of the Mind"
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+    PlayEffect White Temp
+    MinimapIcon 2 White Circle
+
+Show # endgamus 7788
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Ice" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Essence of the Mind" "Perfect Essence of Alacrity" "Perfect Essence of Electricity" "Perfect Essence of Flames" "Perfect Essence of Grounding" "Perfect Essence of Insulation" "Perfect Essence of Thawing" "Perfect Essence of the Body" "Perfect Essence of the Infinite"
+    SetFontSize 35
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 210 178 135 255
+
+Show # endgamus 7802
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType "Essence"
+    SetFontSize 45
+    SetTextColor 0 255 255 255
+    SetBorderColor 0 255 255 255
+    SetBackgroundColor 255 0 255 255
+    PlayEffect Pink
+    MinimapIcon 0 Pink Pentagon
+    PlayAlertSound 3 85
+
+Hide # endgamus 7819
+    AreaLevel >= 75
+    Class == "Omen"
+    BaseType == "Omen of Gambling" "Omen of Refreshment" "Omen of the Sovereign"
+    SetFontSize 25
+    SetTextColor 240 207 132
+    SetBorderColor 240 207 132
+
+Show # endgamus 7826
+    AreaLevel >= 75
+    Class == "Omen"
+    BaseType == "Aldur's Saga" "Head of the King" "Omen of Chance" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Light" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling" "Omen of Abyssal Echoes" "Omen of Corruption"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 152
+
+Show # endgamus 7837
+    AreaLevel >= 75
+    Class == "Omen"
+    BaseType == "Omen of Reinforcements" "Omen of the Hunt" "Omen of Secret Compartments"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 245 105 90 255
+    PlayEffect Red
+    MinimapIcon 0 Red Circle
+    PlayAlertSound 11 102
+
+Show # endgamus 7848
+    AreaLevel >= 75
+    Class == "Omen"
+    BaseType == "Omen of Amelioration" "Omen of Sinistral Necromancy" "Omen of the Blessed" "Omen of Sinistral Crystallisation" "Uhtred's Saga" "Omen of Putrefaction" "Omen of Dextral Crystallisation" "Omen of Sanctification" "Olroth's Saga" "Omen of Answered Prayers"
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 105 90 255
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 82
+
+Show # endgamus 7859
+    AreaLevel >= 75
+    Class == "Omen"
+    BaseType == "Omen of Bartering" "Medved's Saga" "Omen of Catalysing Exaltation" "Omen of Dextral Exaltation" "Omen of Dextral Necromancy" "Omen of Greater Exaltation" "Vorana's Saga"
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 139 87 255
+    PlayEffect White
+    MinimapIcon 1 Yellow Circle
+    PlayAlertSound 2 92
+
+Show # endgamus 7870
+    AreaLevel >= 75
+    Class == "Omen"
+    BaseType == "Omen of the Liege" "Omen of Resurgence" "Omen of the Blackblooded" "Omen of Sinistral Exaltation" "Omen of the Ancients"
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+    PlayEffect White Temp
+    MinimapIcon 2 White Circle
+
+Show # endgamus 7893
+    AreaLevel >= 75
+    Class == "Omen"
+    BaseType "Omen "
+    SetFontSize 45
+    SetTextColor 0 255 255 255
+    SetBorderColor 0 255 255 255
+    SetBackgroundColor 255 0 255 255
+    PlayEffect Pink
+    MinimapIcon 0 Pink Pentagon
+    PlayAlertSound 3 85
+
+Show # endgamus 8230
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Breach Splinter"
+    StackSize >= 24
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 220 0 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Kite
+    PlayAlertSound 16 102
+
+Show # endgamus 8243
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Breach Splinter"
+    StackSize >= 3
+    StackSize <= 23
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+    PlayEffect White Temp
+    MinimapIcon 1 White Kite
+    PlayAlertSound 2 82
+
+Show # endgamus 8257
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Breach Splinter"
+    StackSize >= 1
+    StackSize <= 2
+    SetFontSize 35
+    MinimapIcon 1 White Kite
+
+Show # endgamus 8265
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Simulacrum Splinter"
+    StackSize >= 140
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 16 107
+
+Show # endgamus 8277
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Simulacrum Splinter"
+    StackSize >= 50
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 220 0 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Kite
+    PlayAlertSound 16 99
+
+Show # endgamus 8289
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Simulacrum Splinter"
+    StackSize >= 12
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 220 0 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Kite
+    PlayAlertSound 16 99
+
+Show # endgamus 8301
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Simulacrum Splinter"
+    StackSize >= 5
+    SetFontSize 45
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 245 139 87 255
+    PlayEffect White
+    MinimapIcon 1 White Kite
+    PlayAlertSound 2 82
+
+Show # endgamus 8313
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Simulacrum Splinter"
+    SetFontSize 40
+    SetTextColor 255 207 132 255
+    SetBorderColor 255 207 132 255
+    SetBackgroundColor 76 51 12 255
+    PlayEffect White Temp
+    MinimapIcon 1 White Kite
+    PlayAlertSound 2 82
+
+# End Kay endgamus
+
+Hide # Kay T13 currency
+    AreaLevel >= 75
+    Class == "Stackable Currency"
+    BaseType == "Lesser Jeweller's Orb" "Orb of Transmutation" "Orb of Augmentation"
+    DisableDropSound True
+
+# Begin Kay roll
+# Identified magic takes priority over socket alerts. Blue = standout mod, purple = strong pair.
+
+Show # Kay roll sale / high level
+    AreaLevel >= 79
+    ItemLevel >= 82
+    Corrupted False
+    Mirrored False
+    Rarity Normal
+    BaseType == "Warmonger Bow" "Warbow" "Obliterator Bow" "Greatsword" "Khanda" "Holy Longsword" "Tyrant Blade" "Storm Dagger" "Honed Dagger" "Plate Piercer" "Spectral Kris" "Vile Robe" "Warlord Cuirass" "Sekhema Sandals" "Tasalian Greaves"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # Kay roll sale / early Greatsword
+    AreaLevel >= 79
+    ItemLevel >= 81
+    Corrupted False
+    Mirrored False
+    Rarity Normal
+    BaseType == "Greatsword"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # Kay roll sale / quality
+    AreaLevel >= 79
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Rarity Normal
+    BaseType == "Warmonger Bow" "Warbow" "Obliterator Bow" "Gemini Bow" "Greatsword" "Khanda" "Holy Longsword" "Tyrant Blade" "Storm Dagger" "Ritual Dagger" "Honed Dagger" "Plate Piercer" "Spectral Kris" "Vile Robe" "Warlord Cuirass" "Sekhema Sandals" "Tasalian Greaves"
+    Quality >= 24
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # Kay roll sale / extra socket on daggers or boots
+    AreaLevel >= 79
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Rarity Normal
+    BaseType == "Storm Dagger" "Ritual Dagger" "Honed Dagger" "Plate Piercer" "Spectral Kris" "Sekhema Sandals" "Tasalian Greaves"
+    Sockets >= 2
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # Kay roll sale / extra socket on two-handers or body armour
+    AreaLevel >= 79
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Rarity Normal
+    BaseType == "Warmonger Bow" "Warbow" "Obliterator Bow" "Gemini Bow" "Greatsword" "Khanda" "Holy Longsword" "Tyrant Blade" "Vile Robe" "Warlord Cuirass"
+    Sockets >= 3
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # Kay roll premium / bows
+    AreaLevel >= 79
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Rarity Magic
+    Identified True
+    BaseType == "Warmonger Bow" "Warbow" "Obliterator Bow" "Gemini Bow"
+    HasExplicitMod >=1 "Merciless" "Tyrannical" "of the Sniper" "of Many"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay roll premium / high level critical bows
+    AreaLevel >= 79
+    ItemLevel >= 82
+    Corrupted False
+    Mirrored False
+    Rarity Magic
+    Identified True
+    BaseType == "Warmonger Bow" "Warbow" "Obliterator Bow" "Gemini Bow"
+    HasExplicitMod >=1 "of Unmaking"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay roll premium / daggers and two-handed swords
+    AreaLevel >= 79
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Rarity Magic
+    Identified True
+    BaseType == "Greatsword" "Khanda" "Holy Longsword" "Tyrant Blade" "Storm Dagger" "Ritual Dagger" "Honed Dagger" "Plate Piercer" "Spectral Kris"
+    HasExplicitMod >=1 "Merciless" "Tyrannical" "of War"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay roll premium / spirit
+    AreaLevel >= 79
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Rarity Magic
+    Identified True
+    BaseType == "Vile Robe" "Warlord Cuirass"
+    HasExplicitMod >=1 "Queen's"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay roll premium / movement speed
+    AreaLevel >= 79
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Rarity Magic
+    Identified True
+    BaseType == "Sekhema Sandals" "Tasalian Greaves"
+    HasExplicitMod >=1 "Hellion's"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay roll pair / bows
+    AreaLevel >= 79
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Rarity Magic
+    Identified True
+    BaseType == "Warmonger Bow" "Warbow" "Obliterator Bow" "Gemini Bow"
+    HasExplicitMod >=1 "Flaring" "Tempered" "Dictator's" "Crystalising" "Carbonising" "Vapourising" "Devastating"
+    HasExplicitMod >=1 "of Acclaim" "of the Marksman" "of Shards" "of Destruction" "of Unmaking"
+    SetFontSize 43
+    SetTextColor 255 255 255 255
+    SetBorderColor 220 140 255 255
+    SetBackgroundColor 92 20 130 255
+    MinimapIcon 0 Purple Diamond
+    PlayEffect Purple
+    PlayAlertSound 2 120
+    CustomAlertSoundOptional "Kay\Shiny.mp3" 150
+
+Show # Kay roll pair / daggers and two-handed swords
+    AreaLevel >= 79
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Rarity Magic
+    Identified True
+    BaseType == "Greatsword" "Khanda" "Holy Longsword" "Tyrant Blade" "Storm Dagger" "Ritual Dagger" "Honed Dagger" "Plate Piercer" "Spectral Kris"
+    HasExplicitMod >=1 "Flaring" "Tempered" "Dictator's" "Crystalising" "Carbonising" "Vapourising" "Devastating"
+    HasExplicitMod >=1 "of Celebration" "of Infamy" "of Unmaking" "of Battle" "of Destruction"
+    SetFontSize 43
+    SetTextColor 255 255 255 255
+    SetBorderColor 220 140 255 255
+    SetBackgroundColor 92 20 130 255
+    MinimapIcon 0 Purple Diamond
+    PlayEffect Purple
+    PlayAlertSound 2 120
+    CustomAlertSoundOptional "Kay\Shiny.mp3" 150
+
+Show # Kay roll pair / body armour
+    AreaLevel >= 79
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Rarity Magic
+    Identified True
+    BaseType == "Vile Robe" "Warlord Cuirass"
+    HasExplicitMod >=1 "Resplendent" "Unfaltering" "Impenetrable" "Prime" "Princess'"
+    HasExplicitMod >=1 "of Haast" "of Ephij" "of Tzteosh" "of Bameth" "of Exile" "of Magma" "of the Ice" "of the Lightning"
+    SetFontSize 43
+    SetTextColor 255 255 255 255
+    SetBorderColor 220 140 255 255
+    SetBackgroundColor 92 20 130 255
+    MinimapIcon 0 Purple Diamond
+    PlayEffect Purple
+    PlayAlertSound 2 120
+    CustomAlertSoundOptional "Kay\Shiny.mp3" 150
+
+Show # Kay roll pair / boots
+    AreaLevel >= 79
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Rarity Magic
+    Identified True
+    BaseType == "Sekhema Sandals" "Tasalian Greaves"
+    HasExplicitMod >=1 "Cheetah's"
+    HasExplicitMod >=1 "of Haast" "of Ephij" "of Tzteosh" "of Bameth" "of Exile" "of Magma" "of the Ice" "of the Lightning"
+    SetFontSize 43
+    SetTextColor 255 255 255 255
+    SetBorderColor 220 140 255 255
+    SetBackgroundColor 92 20 130 255
+    MinimapIcon 0 Purple Diamond
+    PlayEffect Purple
+    PlayAlertSound 2 120
+    CustomAlertSoundOptional "Kay\Shiny.mp3" 150
+
+Hide # Kay roll miss / identified magic only
+    AreaLevel >= 79
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Rarity Magic
+    Identified True
+    BaseType == "Warmonger Bow" "Warbow" "Obliterator Bow" "Gemini Bow" "Greatsword" "Khanda" "Holy Longsword" "Tyrant Blade" "Storm Dagger" "Ritual Dagger" "Honed Dagger" "Plate Piercer" "Spectral Kris" "Vile Robe" "Warlord Cuirass" "Sekhema Sandals" "Tasalian Greaves"
+    DisableDropSound True
+
+# End Kay roll
+
+Hide # Kay map magic jewels
+    AreaLevel >= 65
+    Class == "Jewels"
+    Rarity Magic
+    DisableDropSound True
+
+# Begin Kay whistle drops
+# ckaiba9 endgamus MNqaRoC0 / 2026-12-18. Numbers refer to the first line of each source rule.
+
+Show # Kay whistle 139
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=2 "of Marshalling" "of Gripping" "of Orchestration"
+    Class == "Jewels"
+    BaseType == "Time-Lost Diamond" "Time-Lost Sapphire"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 155
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=2 "of Annihilation" "of Potency" "of Unmaking" "of Annihilating"
+    Class == "Jewels"
+    BaseType == "Time-Lost Diamond" "Time-Lost Emerald" "Time-Lost Sapphire"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 171
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=2 "of Annihilation" "of Deadliness" "of Demolishing" "of Potency" "of Hunting"
+    Class == "Jewels"
+    BaseType == "Time-Lost Diamond" "Time-Lost Emerald" "Time-Lost Sapphire"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 187
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=2 "of Marshalling" "of Gripping"
+    Class == "Jewels"
+    BaseType == "Diamond" "Sapphire"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 203
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=2 "of Annihilation" "of Deadliness" "of Demolishing" "of Potency"
+    Class == "Jewels"
+    BaseType == "Diamond" "Sapphire" "Emerald"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 219
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "Merciless" "Tyrannical" "of War"
+    Class == "Talismans"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 261
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic
+    HasExplicitMod >=2 "Regicidal" "of Merit"
+    Class == "Relics"
+    BaseType == "Amphora Relic" "Tapestry Relic"
+    SetFontSize 45
+    SetTextColor 0 0 255 255
+    SetBorderColor 0 0 255 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 277
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic
+    HasExplicitMod >=2 "Hasted" "of Investigation" "of Eluding" "of Merit"
+    Class == "Relics"
+    BaseType == "Urn Relic" "Seal Relic"
+    SetFontSize 45
+    SetTextColor 0 0 255 255
+    SetBorderColor 0 0 255 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 293
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic
+    HasExplicitMod >=1 "Saturated"
+    Class == "Life Flasks" "Mana Flasks"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 308
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic
+    HasExplicitMod >=1 "Sunburst"
+    Class == "Charms"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 323
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=2 "Shocking" "Discharging" "Electrocuting" "Entombing" "Blasting" "Cremating" "Tempered" "Flaring"
+    Class == "Rings" "Gloves"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 338
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "of Unending" "of Invigoration" "of Jordan" "of the Taskmaster" "of the Despot" "Unshackling" "of Scattering" "of Coherence"
+    Class == "Rings" "Belts"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 353
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "of the Sorcerer" "of the Overseer" "of Battle" "of the Sharpshooter" "of Sabotage"
+    Class == "Amulets"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 368
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "of Unmaking"
+    Class == "Bows"
+    ItemLevel >= 82
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 384
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "of Many" "Tyrannical" "Merciless"
+    Class == "Bows"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 399
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "Merciless" "Tyrannical"
+    Class == "Crossbows"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 414
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "Tyrannical" "Merciless"
+    Class == "Spears"
+    BaseType == "Akoyan Spear" "Grand Spear" "Flying Spear"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 430
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "Tyrannical" "Merciless" "of War"
+    Class == "Quarterstaves"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 445
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "Slavedriver's"
+    Class == "Sceptres"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 460
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "of Unmaking"
+    Class == "Talismans"
+    BaseType == "Spiny Talisman"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 476
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "of Armageddon" "Annihilating"
+    Class == "Wands" "Staves"
+    BaseType == "Withered Wand"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 492
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "Sorceror's" "Winter's" "Apocalyptic"
+    Class == "Staves"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 507
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "Virile"
+    Class == "Rings"
+    BaseType == "Vitalic Ring"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 523
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "Calculating" "Zaffre"
+    Class == "Rings"
+    BaseType == "Mnemonic Ring"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 539
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "of Celebration" "Merciless"
+    Class == "Spears"
+    BaseType == "Soaring Spear"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 651
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "of War"
+    Class == "One Hand Maces"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 874
+    AreaLevel >= 75
+    BaseType == "Absent Amulet" "Refined Breach Ring"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 152
+
+Show # Kay whistle 938
+    AreaLevel >= 75
+    ItemLevel >= 82
+    BaseType == "Dusk Ring"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 152
+
+Show # Kay whistle 1115
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "Princess'" "Duchess'" "Queen's"
+    Class == "Helmets" "Body Armours" "Foci" "Targes" "Crest Shields" "Tower Shields"
+    BaseType == "Vile Robe"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 1285
+    AreaLevel >= 75
+    ItemLevel >= 81
+    Rarity Normal
+    BaseType == "Chiming Staff"
+    Sockets = 3
+    Corrupted False
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # Kay whistle 1824
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic
+    HasExplicitMod >=1 "of the Enchanter"
+    Class == "Foci"
+    BaseType == "Tasalian Focus"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 1948
+    AreaLevel >= 75
+    Identified True
+    Corrupted False
+    Rarity Magic Rare
+    HasExplicitMod >=1 "Tyrannical" "Merciless" "of War" "Flaring" "of Battle" "of Detonation" "of Pyrotechnics"
+    Class == "Two Hand Swords" "Daggers" "Traps"
+    BaseType == "Holy Longsword" "Tyrant Blade" "Storm Dagger" "Ritual Dagger" "Voltaic Trap" "Heavy Trap" "Warmonger Bow" "Warbow" "Obliterator Bow" "Khanda" "Hexed Blade" "Greatsword" "Honed Dagger" "Spectral Kris" "Plate Piercer" "Extravagant Crossbow" "Siege Crossbow"
+    SetFontSize 45
+    SetTextColor 0 50 255 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 154
+
+Show # Kay whistle 2218
+    AreaLevel >= 75
+    Corrupted False
+    Sockets >= 3
+    Rarity Normal Magic Rare
+    Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Traps" "Two Hand Maces" "Two Hand Swords"
+    BaseType == "Akoyan Spear" "Amphora Trap" "Ancestral Tiara" "Balanced Longsword" "Bolting Quarterstaff" "Cinquedea" "Daggerfoot Shoes" "Dark Blade" "Desolate Crossbow" "Drakeskin Boots" "Dueling Wand" "Falconer's Jacket" "Flying Spear" "Gemini Bow" "Greatsword" "Grinning Mask" "Holy Longsword" "Honed Dagger" "Imperial Greathelm" "Jade Talisman" "Kalguuran Shortsword" "Maji Talisman" "Masterwork Trap" "Mechanised Trap" "Messer" "Molten Shortsword" "Obliterator Bow" "Polished Bracers" "Rattling Sceptre" "Razor Quarterstaff" "Ritual Dagger" "Secured Wraps" "Sekhema Sandals" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Sleek Jacket" "Slipstrike Vest" "Storm Dagger" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Tyrant Blade" "Vile Robe" "Warmonger Bow" "Spiny Talisman" "Quickslip Shoes" "Charmed Shoes" "Wanderer Shoes" "Sandsworn Sandals" "Luxurious Slippers" "Bound Sandals" "Sacramental Robe" "Dragonscale Boots" "Cavalry Boots" "Ornate Greaves" "Vaal Greaves"
+    ItemLevel >= 82
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # Kay whistle 2233
+    AreaLevel >= 75
+    Corrupted False
+    Sockets >= 2
+    Rarity Normal Magic Rare
+    Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Wands"
+    BaseType == "Akoyan Spear" "Amphora Trap" "Ancestral Tiara" "Balanced Longsword" "Bolting Quarterstaff" "Cinquedea" "Daggerfoot Shoes" "Dark Blade" "Desolate Crossbow" "Drakeskin Boots" "Dueling Wand" "Falconer's Jacket" "Flying Spear" "Gemini Bow" "Greatsword" "Grinning Mask" "Holy Longsword" "Honed Dagger" "Imperial Greathelm" "Jade Talisman" "Kalguuran Shortsword" "Maji Talisman" "Masterwork Trap" "Mechanised Trap" "Messer" "Molten Shortsword" "Obliterator Bow" "Polished Bracers" "Rattling Sceptre" "Razor Quarterstaff" "Ritual Dagger" "Secured Wraps" "Sekhema Sandals" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Sleek Jacket" "Slipstrike Vest" "Storm Dagger" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Tyrant Blade" "Vile Robe" "Warmonger Bow" "Spiny Talisman" "Quickslip Shoes" "Charmed Shoes" "Wanderer Shoes" "Sandsworn Sandals" "Luxurious Slippers" "Bound Sandals" "Sacramental Robe" "Dragonscale Boots" "Cavalry Boots" "Ornate Greaves" "Vaal Greaves"
+    ItemLevel >= 82
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # Kay whistle 2260
+    AreaLevel >= 75
+    Corrupted False
+    Sockets >= 3
+    Rarity Normal
+    Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Traps" "Two Hand Maces" "Two Hand Swords"
+    BaseType == "Aberrant Sledge" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Chain Tiara" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Embroidered Gloves" "Engraved Bracers" "Exquisite Vest" "Fanatic Bow" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Heartwood Shortbow" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hunting Shoes" "Ironclad Vestments" "Irradiated Tablet" "Lattice Sandals" "Loaded Belt" "Morning Star" "Moulded Mitts" "Ornate Belt" "Ornate Gauntlets" "Perching Staff" "Permafrost Staff" "Primal Markings" "Primed Quiver" "Primordial Blade" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Runic Fork" "Sacred Focus" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Siphoning Wand" "Smuggler Coat" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Torment Club" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Utility Wraps" "Velvet Cap" "Warding Quarterstaff" "Winged Spear" "Ancestral Tiara" "Daggerfoot Shoes" "Dueling Wand" "Obliterator Bow" "Polished Bracers" "Secured Wraps" "Sekhema Sandals" "Sinister Quarterstaff" "Sirenscale Gloves" "Sleek Jacket" "Slipstrike Vest" "Tasalian Focus" "Tawhoan Tower Shield" "Vile Robe" "Soaring Spear" "Vaal Gloves" "Opulent Gloves" "Grim Gloves" "Kamasan Tiara" "Sorcerous Tiara" "Vaal Wraps" "Elegant Wraps" "War Wraps" "Feathered Raiment" "Buckled Wraps" "Intricate Gloves" "Pauascale Gloves" "Viper Cap" "Imperial Greathelm" "Massive Mitts" "Vaal Mitts" "Ornate Mitts" "Knightly Mitts" "Blacksteel Gauntlets" "Warlord Cuirass"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # Kay whistle 2274
+    AreaLevel >= 75
+    Corrupted False
+    Sockets >= 2
+    Rarity Normal
+    Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Wands"
+    BaseType == "Aberrant Sledge" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Chain Tiara" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Embroidered Gloves" "Engraved Bracers" "Exquisite Vest" "Fanatic Bow" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Heartwood Shortbow" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hunting Shoes" "Ironclad Vestments" "Irradiated Tablet" "Lattice Sandals" "Loaded Belt" "Morning Star" "Moulded Mitts" "Ornate Belt" "Ornate Gauntlets" "Perching Staff" "Permafrost Staff" "Primal Markings" "Primed Quiver" "Primordial Blade" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Runic Fork" "Sacred Focus" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Siphoning Wand" "Smuggler Coat" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Torment Club" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Utility Wraps" "Velvet Cap" "Warding Quarterstaff" "Winged Spear" "Ancestral Tiara" "Daggerfoot Shoes" "Dueling Wand" "Obliterator Bow" "Polished Bracers" "Secured Wraps" "Sekhema Sandals" "Sinister Quarterstaff" "Sirenscale Gloves" "Sleek Jacket" "Slipstrike Vest" "Tasalian Focus" "Tawhoan Tower Shield" "Vile Robe" "Soaring Spear" "Vaal Gloves" "Opulent Gloves" "Grim Gloves" "Kamasan Tiara" "Sorcerous Tiara" "Vaal Wraps" "Elegant Wraps" "War Wraps" "Feathered Raiment" "Buckled Wraps" "Intricate Gloves" "Pauascale Gloves" "Viper Cap" "Imperial Greathelm" "Massive Mitts" "Vaal Mitts" "Ornate Mitts" "Knightly Mitts" "Blacksteel Gauntlets" "Warlord Cuirass"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # Kay whistle 2352
+    AreaLevel >= 75
+    BaseType == "Signet Wombgift" "Ornate Wombgift" "Banded Wombgift"
+    ItemLevel >= 83
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 140
+
+Show # Kay whistle 6220
+    AreaLevel >= 75
+    Class == "Augment"
+    BaseType == "Carved Majesty" "Emergent Possibility" "Guatelitzi's Thesis" "Jiquani's Soul Core of Severing" "Opiloti's Soul Core of Assault" "Perfect Adept Rune" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Stone Rune" "Quipolatl's Thesis" "Tecrod's Gaze" "Amanamu's Gaze" "Emergent Vigour" "Fox Idol" "Greater Rune of Alacrity" "Greater Rune of Leadership" "Idol of Eramir" "Idol of Ralakesh" "Idol of Sirrius" "Jiquani's Soul Core of Radiance" "Perfect Body Rune" "Perfect Charging Rune" "Perfect Glacial Rune" "Perfect Inspiration Rune" "Perfect Iron Rune" "Perfect Resolve Rune" "Perfect Robust Rune" "Perfect Storm Rune" "Perfect Ward Rune" "Rabbit Idol" "Soul Core of Vizoma" "Ulaman's Gaze"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 142
+
+Show # Kay whistle 6499
+    AreaLevel >= 75
+    Class == "Skill Gems" "Support Gems"
+    BaseType == "Atalui's Bloodletting" "Breachlord's Amalgam" "Breachlord's Rift" "Uhtred's Omen" "Vorana's Siege" "Xoph's Pyre" "Khatal's Rejuvenation" "Mórrigan's Insight" "Doedre's Undoing" "Medved's Felling" "Hyrri's Draw" "Sevira's Devotion" "Kaom's Madness" "Trickster's Shard" "Silas' Hunger" "Zerphi's Infamy"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 151
+
+Show # Kay whistle 6595
+    AreaLevel >= 75
+    GemLevel >= 20
+    BaseType "Uncut Spirit Gem"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 146
+
+Show # Kay whistle 6606
+    AreaLevel >= 75
+    GemLevel >= 20
+    BaseType "Uncut Skill Gem"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 141
+
+Show # Kay whistle 7909
+    AreaLevel >= 75
+    BaseType == "Olroth's Reliquary Key" "Ritualistic Reliquary Key" "Tangmazu's Reliquary Key" "The Arbiter's Reliquary Key" "The Trialmaster's Reliquary Key" "Xesht's Reliquary Key" "Zarokh's Reliquary Key"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 145
+
+Show # Kay whistle 8324
+    AreaLevel >= 75
+    BaseType == "Origin Spark" "Faded Crisis Fragment" "Origin Cradle" "Origin Core" "head of the king"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 145
+
+# End Kay whistle drops
+
+# Begin Kay T15 gear
+# Conquerors of Wraeclast / 2026-12-18. Apply before T12 gear, socket and identified exceptions.
+
+Show # Unidentified tier 5 on selected bases
+    AreaLevel >= 79
+    Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+    Rarity Rare
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Identified False
+    UnidentifiedItemTier >= 5
+    BaseType == "Abyssal Cuirass" "Adherent Cuffs" "Akoyan Spear" "Ancestral Sword" "Ancestral Tiara" "Array Buckler" "Assassin Garb" "Blacksteel Crest Shield" "Blacksteel Gauntlets" "Blacksteel Sabatons" "Bolting Quarterstaff" "Broadhead Quiver" "Chiming Staff" "Conjurer Mantle" "Corsair Coat" "Cryptic Crown" "Cryptic Leggings" "Daggerfoot Shoes" "Dastard Armour" "Death Mail" "Desert Buckler" "Desolate Crossbow" "Drakeskin Boots" "Dueling Wand" "Falconer's Jacket" "Fanatic Bow" "Fanatic Greathammer" "Flying Spear" "Freebooter Cap" "Galvanic Wand" "Gelid Staff" "Gemini Bow" "Gladiatorial Helm" "Golden Targe" "Greatsword" "Grinning Mask" "Holy Longsword" "Imperial Greathelm" "Imperial Sword" "Jade Talisman" "Kamasan Tiara" "Khanda" "Maji Talisman" "Marauding Mace" "Massive Greathammer" "Massive Mitts" "Mechanised Trap" "Messer" "Obliterator Bow" "Omen Sceptre" "Ornate Knife" "Paralysing Staff" "Penetrating Quiver" "Plate Piercer" "Polished Bracers" "Primed Quiver" "Rattling Sceptre" "Razor Quarterstaff" "Reaping Staff" "Ritual Dagger" "Sandsworn Sandals" "Secured Wraps" "Sekhema Sandals" "Shrine Sceptre" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Skullcrusher Quarterstaff" "Sleek Jacket" "Slipstrike Vest" "Soldier Cuirass" "Spectral Kris" "Stalking Bracers" "Stoic Sceptre" "Storm Dagger" "Striking Quarterstaff" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Toxic Quiver" "Trarthan Cannon" "Tyrant Blade" "Vaal Gloves" "Vaal Greaves" "Vile Robe" "Visceral Quiver" "Volant Quiver" "Voltaic Staff" "Voltaic Trap" "Warbow" "Warlord Cuirass" "Warmonger Bow" "Withered Wand" "Wolfskin Mantle"
+    SetFontSize 44
+    SetTextColor 255 245 135
+    SetBackgroundColor 52 24 78
+    SetBorderColor 206 151 255
+    MinimapIcon 1 Purple Diamond
+    PlayEffect Purple Temp
+    PlayAlertSound 2 120
+    CustomAlertSoundOptional "Kay\Nani Nani.mp3" 126
+
+Show # Two strong modifiers including a core stat / Bows, Crossbows, Daggers, One Hand Maces, One Hand Swords, Quarterstaves, Spears, Talismans, Traps, Two Hand Maces, Two Hand Swords
+    AreaLevel >= 79
+    Class == "Bows" "Crossbows" "Daggers" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Traps" "Two Hand Maces" "Two Hand Swords"
+    Rarity Rare
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Identified True
+    BaseType == "Akoyan Spear" "Ancestral Sword" "Bolting Quarterstaff" "Desolate Crossbow" "Fanatic Bow" "Fanatic Greathammer" "Flying Spear" "Gemini Bow" "Greatsword" "Holy Longsword" "Imperial Sword" "Jade Talisman" "Khanda" "Maji Talisman" "Marauding Mace" "Massive Greathammer" "Mechanised Trap" "Messer" "Obliterator Bow" "Ornate Knife" "Plate Piercer" "Razor Quarterstaff" "Ritual Dagger" "Siege Crossbow" "Sinister Quarterstaff" "Skullcrusher Quarterstaff" "Spectral Kris" "Storm Dagger" "Striking Quarterstaff" "Trarthan Cannon" "Tyrant Blade" "Voltaic Trap" "Warbow" "Warmonger Bow"
+    HasExplicitMod >=1 "Carbonising" "Cremating" "Crystalising" "Devastating" "Dictator's" "Electrocuting" "Entombing" "Flaring" "Merciless" "Tyrannical" "Vapourising"
+    HasExplicitMod >=2 "Carbonising" "Cremating" "Crystalising" "Devastating" "Dictator's" "Electrocuting" "Entombing" "Flaring" "Merciless" "Tyrannical" "Vapourising" "of Acclaim" "of Battle" "of Celebration" "of Infamy" "of Many" "of Unmaking" "of War" "of the Marksman" "of the Sniper"
+    SetFontSize 44
+    SetTextColor 255 245 135
+    SetBackgroundColor 52 24 78
+    SetBorderColor 206 151 255
+    MinimapIcon 1 Purple Diamond
+    PlayEffect Purple Temp
+    PlayAlertSound 12 140
+
+Show # Two strong modifiers including a core stat / Quivers
+    AreaLevel >= 79
+    Class == "Quivers"
+    Rarity Rare
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Identified True
+    BaseType == "Broadhead Quiver" "Penetrating Quiver" "Primed Quiver" "Toxic Quiver" "Visceral Quiver" "Volant Quiver"
+    HasExplicitMod >=1 "Blasting" "Discharging" "Flaring" "Impaling" "Polar" "of the Archer"
+    HasExplicitMod >=2 "Blasting" "Discharging" "Flaring" "Impaling" "Nimble" "Polar" "of Destruction" "of Renown" "of Unmaking" "of the Archer"
+    SetFontSize 44
+    SetTextColor 255 245 135
+    SetBackgroundColor 52 24 78
+    SetBorderColor 206 151 255
+    MinimapIcon 1 Purple Diamond
+    PlayEffect Purple Temp
+    PlayAlertSound 12 140
+
+Show # Two strong modifiers including a core stat / Wands, Staves
+    AreaLevel >= 79
+    Class == "Staves" "Wands"
+    Rarity Rare
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Identified True
+    BaseType == "Chiming Staff" "Dueling Wand" "Galvanic Wand" "Gelid Staff" "Paralysing Staff" "Reaping Staff" "Voltaic Staff" "Withered Wand"
+    HasExplicitMod >=1 "Annihilating" "Apocalyptic" "Desolating" "Glacial" "Glyphic" "Immolating" "Infernal" "Ravaging" "Runic" "Sorceror's" "Storming" "Thunderous" "Winter's"
+    HasExplicitMod >=2 "Annihilating" "Apocalyptic" "Desolating" "Flamebound" "Frostbound" "Glacial" "Glyphic" "Immolating" "Infernal" "Lich's" "Ravaging" "Runic" "Sorceror's" "Stormbound" "Storming" "Thunderous" "Winter's" "of Finesse" "of Prestidigitation" "of Unmaking"
+    SetFontSize 44
+    SetTextColor 255 245 135
+    SetBackgroundColor 52 24 78
+    SetBorderColor 206 151 255
+    MinimapIcon 1 Purple Diamond
+    PlayEffect Purple Temp
+    PlayAlertSound 12 140
+
+Show # Two strong modifiers including a core stat / Sceptres
+    AreaLevel >= 79
+    Class == "Sceptres"
+    Rarity Rare
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Identified True
+    BaseType == "Omen Sceptre" "Rattling Sceptre" "Shrine Sceptre" "Stoic Sceptre"
+    HasExplicitMod >=1 "King's" "Prince's"
+    HasExplicitMod >=2 "King's" "Overseer's" "Prince's" "Slavedriver's" "of the Rector"
+    SetFontSize 44
+    SetTextColor 255 245 135
+    SetBackgroundColor 52 24 78
+    SetBorderColor 206 151 255
+    MinimapIcon 1 Purple Diamond
+    PlayEffect Purple Temp
+    PlayAlertSound 12 140
+
+Show # Two strong modifiers including a core stat / Body Armours
+    AreaLevel >= 79
+    Class == "Body Armours"
+    Rarity Rare
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Identified True
+    BaseType == "Abyssal Cuirass" "Assassin Garb" "Conjurer Mantle" "Corsair Coat" "Dastard Armour" "Death Mail" "Falconer's Jacket" "Sleek Jacket" "Slipstrike Vest" "Soldier Cuirass" "Vile Robe" "Warlord Cuirass" "Wolfskin Mantle"
+    HasExplicitMod >=1 "Antelope's" "Banshee's" "Fugitive" "Godly" "Illusion's" "Impenetrable" "Impervious" "Incorporeal" "Interpermeated" "Prime" "Queen's" "Rapturous" "Resplendent" "Unfaltering"
+    HasExplicitMod >=2 "Antelope's" "Banshee's" "Fugitive" "Godly" "Illusion's" "Impenetrable" "Impervious" "Incandescent" "Incorporeal" "Interpermeated" "Lissome" "Prime" "Princess'" "Queen's" "Rapturous" "Resplendent" "Unfaltering" "Unmoving" "of Bameth" "of Ephij" "of Exile" "of Haast" "of Magma" "of Tzteosh" "of the Ice" "of the Lightning"
+    SetFontSize 44
+    SetTextColor 255 245 135
+    SetBackgroundColor 52 24 78
+    SetBorderColor 206 151 255
+    MinimapIcon 1 Purple Diamond
+    PlayEffect Purple Temp
+    PlayAlertSound 12 140
+
+Show # Two strong modifiers including a core stat / Boots
+    AreaLevel >= 79
+    Class == "Boots"
+    Rarity Rare
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Identified True
+    BaseType == "Blacksteel Sabatons" "Cryptic Leggings" "Daggerfoot Shoes" "Drakeskin Boots" "Sandsworn Sandals" "Sekhema Sandals" "Tasalian Greaves" "Vaal Greaves"
+    HasExplicitMod >=1 "Cheetah's" "Hellion's"
+    HasExplicitMod >=2 "Athlete's" "Cheetah's" "Hellion's" "Impregnable" "Mirage's" "Unassailable" "of Bameth" "of Ephij" "of Exile" "of Haast" "of Magma" "of Tzteosh" "of the Ice" "of the Lightning"
+    SetFontSize 44
+    SetTextColor 255 245 135
+    SetBackgroundColor 52 24 78
+    SetBorderColor 206 151 255
+    MinimapIcon 1 Purple Diamond
+    PlayEffect Purple Temp
+    PlayAlertSound 12 140
+
+Show # Two strong modifiers including a core stat / Helmets
+    AreaLevel >= 79
+    Class == "Helmets"
+    Rarity Rare
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Identified True
+    BaseType == "Ancestral Tiara" "Cryptic Crown" "Freebooter Cap" "Gladiatorial Helm" "Grinning Mask" "Imperial Greathelm" "Kamasan Tiara"
+    HasExplicitMod >=1 "Dazzling" "Elusory" "Enveloped" "Fecund" "Illusory" "Impregnable" "Inspired" "Mirage's" "Unassailable"
+    HasExplicitMod >=2 "Dazzling" "Elusory" "Enveloped" "Fecund" "Illusory" "Impregnable" "Inspired" "Mirage's" "Unassailable" "of Bameth" "of Ephij" "of Exile" "of Haast" "of Magma" "of Tzteosh" "of the Ice" "of the Lightning" "of the Titan" "of the Virtuoso" "of the Wind"
+    SetFontSize 44
+    SetTextColor 255 245 135
+    SetBackgroundColor 52 24 78
+    SetBorderColor 206 151 255
+    MinimapIcon 1 Purple Diamond
+    PlayEffect Purple Temp
+    PlayAlertSound 12 140
+
+Show # Two strong modifiers including a core stat / Gloves
+    AreaLevel >= 79
+    Class == "Gloves"
+    Rarity Rare
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Identified True
+    BaseType == "Adherent Cuffs" "Blacksteel Gauntlets" "Massive Mitts" "Polished Bracers" "Secured Wraps" "Sirenscale Gloves" "Stalking Bracers" "Vaal Gloves"
+    HasExplicitMod >=1 "Athlete's" "Cremating" "Electrocuting" "Entombing" "Flaring" "Impregnable" "Mirage's" "Unassailable" "of Dueling" "of Renown"
+    HasExplicitMod >=2 "Athlete's" "Cremating" "Electrocuting" "Entombing" "Flaring" "Impregnable" "Mirage's" "Unassailable" "of Bameth" "of Dueling" "of Ephij" "of Exile" "of Haast" "of Magma" "of Renown" "of Ruin" "of Tzteosh" "of the Ice" "of the Lightning" "of the Wind"
+    SetFontSize 44
+    SetTextColor 255 245 135
+    SetBackgroundColor 52 24 78
+    SetBorderColor 206 151 255
+    MinimapIcon 1 Purple Diamond
+    PlayEffect Purple Temp
+    PlayAlertSound 12 140
+
+Show # Two strong modifiers including a core stat / Bucklers, Tower Shields, Crest Shields, Targes, Foci
+    AreaLevel >= 79
+    Class == "Bucklers" "Crest Shields" "Foci" "Targes" "Tower Shields"
+    Rarity Rare
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Identified True
+    BaseType == "Array Buckler" "Blacksteel Crest Shield" "Desert Buckler" "Golden Targe" "Tasalian Focus" "Tawhoan Tower Shield"
+    HasExplicitMod >=1 "Fecund" "Impenetrable" "Impregnable" "Incandescent" "Mirage's" "Occultist's" "Resplendent" "Unassailable"
+    HasExplicitMod >=2 "Fecund" "Impenetrable" "Impregnable" "Incandescent" "Mirage's" "Occultist's" "Resplendent" "Unassailable" "of Bameth" "of Ephij" "of Exile" "of Haast" "of Magma" "of Prestidigitation" "of Ruin" "of Tzteosh" "of the Ice" "of the Lightning" "of the Titan" "of the Virtuoso"
+    SetFontSize 44
+    SetTextColor 255 245 135
+    SetBackgroundColor 52 24 78
+    SetBorderColor 206 151 255
+    MinimapIcon 1 Purple Diamond
+    PlayEffect Purple Temp
+    PlayAlertSound 12 140
+
+Show # Crafting bases / ilvl 82+
+    AreaLevel >= 79
+    Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+    Rarity Normal
+    ItemLevel >= 82
+    Corrupted False
+    Mirrored False
+    BaseType == "Greatsword" "Khanda" "Sekhema Sandals" "Tasalian Greaves" "Warbow" "Warlord Cuirass" "Warmonger Bow"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    MinimapIcon 0 Blue Diamond
+    PlayEffect Blue
+    PlayAlertSound 3 133
+
+Show # Crafting bases / ilvl 79+ / 3 sockets
+    AreaLevel >= 79
+    Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+    Rarity Normal Magic
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Sockets >= 3
+    BaseType == "Assassin Garb" "Holy Longsword" "Massive Greathammer" "Obliterator Bow" "Vile Robe"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    MinimapIcon 0 Blue Diamond
+    PlayEffect Blue
+    PlayAlertSound 3 133
+
+Show # Crafting bases / ilvl 79+ / 2 sockets
+    AreaLevel >= 79
+    Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+    Rarity Normal Magic
+    ItemLevel >= 79
+    Corrupted False
+    Mirrored False
+    Sockets >= 2
+    BaseType == "Dueling Wand" "Kamasan Tiara" "Spectral Kris"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    MinimapIcon 0 Blue Diamond
+    PlayEffect Blue
+    PlayAlertSound 3 133
+
+Show # Crafting bases / ilvl 80+ / 3 sockets
+    AreaLevel >= 79
+    Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+    Rarity Normal Magic
+    ItemLevel >= 80
+    Corrupted False
+    Mirrored False
+    Sockets >= 3
+    BaseType == "Greatsword" "Slipstrike Vest" "Warlord Cuirass" "Warmonger Bow"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    MinimapIcon 0 Blue Diamond
+    PlayEffect Blue
+    PlayAlertSound 3 133
+
+Show # Crafting bases / ilvl 80+ / 2 sockets
+    AreaLevel >= 79
+    Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+    Rarity Normal Magic
+    ItemLevel >= 80
+    Corrupted False
+    Mirrored False
+    Sockets >= 2
+    BaseType == "Ancestral Tiara" "Massive Mitts" "Secured Wraps" "Sekhema Sandals" "Sirenscale Gloves" "Storm Dagger" "Tasalian Greaves" "Tawhoan Tower Shield"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    MinimapIcon 0 Blue Diamond
+    PlayEffect Blue
+    PlayAlertSound 3 133
+
+Hide # Stop the previous single-mod, socket and tier rules for these classes
+    AreaLevel >= 79
+    Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+    Rarity Normal Magic Rare
+    DisableDropSound True
+
+# End Kay T15 gear
+
+# Begin Kay T12
+# Conquerors of Wraeclast / 2026-12-17 / 5 Chaos watchlist. T11 starts at area 75.
+# Check Vaal outcomes first, even when dropping the item outside the map.
+
+Show # Extra socket after corruption
+    Rarity Unique
+    BaseType == "Ancient Visor" "Monument Greaves" "Ancient Leggings" "Grand Cuisses" "Helix Spear" "Heraldric Tower Shield" "Hunting Shoes" "Searing Wand" "Trimmed Greaves" "Vaal Tower Shield"
+    Corrupted True
+    Sockets >= 2
+    SetFontSize 45
+    SetTextColor 255 245 184 255
+    SetBorderColor 255 200 65 255
+    SetBackgroundColor 99 40 4 255
+    MinimapIcon 0 Yellow Star
+    PlayEffect Yellow
+    PlayAlertSound 6 150
+    CustomAlertSoundOptional "Kay\Jealous.mp3" 188
+
+Hide # Other outcomes on corruption targets
+    Rarity Unique
+    BaseType == "Ancient Visor" "Monument Greaves" "Ancient Leggings" "Grand Cuisses" "Helix Spear" "Heraldric Tower Shield" "Hunting Shoes" "Searing Wand" "Trimmed Greaves" "Vaal Tower Shield"
+    Corrupted True
+    DisableDropSound True
+
+Show # Corruption candidates / extra socket
+    AreaLevel >= 75
+    Rarity Unique
+    BaseType == "Ancient Visor" "Monument Greaves" "Ancient Leggings" "Grand Cuisses" "Helix Spear" "Heraldric Tower Shield" "Hunting Shoes" "Searing Wand" "Trimmed Greaves" "Vaal Tower Shield"
+    Corrupted False
+    Mirrored False
+    SetFontSize 44
+    SetTextColor 255 240 255 255
+    SetBorderColor 236 145 255 255
+    SetBackgroundColor 82 12 112 255
+    MinimapIcon 0 Purple Star
+    PlayEffect Purple
+    PlayAlertSound 2 110
+    CustomAlertSoundOptional "Kay\You have to corrupt this.mp3" 165
+
+Show # Unique bases / more than one unique can share a base
+    AreaLevel >= 75
+    Rarity Unique
+    BaseType == "Aberrant Sledge" "Adorned Coat" "Amber Amulet" "Amethyst Ring" "Anemic Flask" "Array Buckler" "Ashbark Talisman" "Blacksteel Tower Shield" "Bloodstone Amulet" "Chain Tiara" "Cinched Boots" "Commander Sword" "Conqueror Plate" "Covetous Blade" "Crucible Tower Shield" "Cursed Blade" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Fanatic Bow" "Featherweight Boots" "Fierce Greathelm" "Furtive Wraps" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Glacial Fortress" "Glass Shank" "Golden Charm" "Grand Manchettes" "Grand Regalia" "Grand Spear" "Heartwood Shortbow" "Heavy Belt" "Heavy Bow" "Intricate Crest Shield" "Jade Amulet" "Lamellar Mail" "Lapis Amulet" "Lattice Sandals" "Lavish Crown" "Leather Vest" "Mail Belt" "Maji Platemail" "Morning Star" "Ornate Belt" "Ornate Ringmail" "Perching Staff" "Plumed Cap" "Primed Quiver" "Prismatic Ring" "Ring" "Riveted Mitts" "Ruby" "Runic Fork" "Sanctuary Sword" "Sapphire" "Sapphire Ring" "Shrine Sceptre" "Silk Robe" "Silver Charm" "Solar Amulet" "Stellar Amulet" "Stoic Sceptre" "Stone Charm" "Tethering Bands" "Time-Lost Diamond" "Timeless Jewel" "Totemic Greatclub" "Trarthan Cannon" "Tribal Bow" "Tribal Mask" "Twilight Longsword" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Utility Belt" "Vampiric Longsword" "Viper Cap" "Winged Dagger"
+    SetFontSize 45
+    SetTextColor 255 245 184 255
+    SetBorderColor 255 200 65 255
+    SetBackgroundColor 99 40 4 255
+    MinimapIcon 0 Yellow Star
+    PlayEffect Yellow
+    PlayAlertSound 6 150
+    CustomAlertSoundOptional "Kay\Jealous.mp3" 188
+
+Hide # Remaining unique gear, jewels, flasks and charms
+    AreaLevel >= 75
+    Rarity Unique
+    Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "Jewels" "Life Flasks" "Mana Flasks" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+    DisableDropSound True
+
+Show # Trade base / ilvl 75+ 
+    AreaLevel >= 75
+    Rarity Normal
+    Corrupted False
+    Mirrored False
+    ItemLevel >= 75
+    BaseType == "Tribal Mask"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    MinimapIcon 0 Blue Diamond
+    PlayEffect Blue
+    PlayAlertSound 3 133
+
+Show # Trade base / ilvl 81+ 
+    AreaLevel >= 75
+    Rarity Normal
+    Corrupted False
+    Mirrored False
+    ItemLevel >= 81
+    BaseType == "Greatsword"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    MinimapIcon 0 Blue Diamond
+    PlayEffect Blue
+    PlayAlertSound 3 133
+
+Show # Trade base / ilvl 82+ 
+    AreaLevel >= 75
+    Rarity Normal
+    Corrupted False
+    Mirrored False
+    ItemLevel >= 82
+    BaseType == "Ancestral Tiara" "Holy Longsword" "Khanda" "Obliterator Bow" "Prismatic Ring" "Sandsworn Sandals" "Sekhema Sandals" "Slipstrike Vest" "Spectral Kris" "Tasalian Greaves" "Warlord Cuirass" "Warmonger Bow"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    MinimapIcon 0 Blue Diamond
+    PlayEffect Blue
+    PlayAlertSound 3 133
+
+Show # Trade base / ilvl 75+  / 3 sockets
+    AreaLevel >= 75
+    Rarity Normal Magic
+    Corrupted False
+    Mirrored False
+    ItemLevel >= 75
+    Sockets >= 3
+    BaseType == "Assassin Garb" "Obliterator Bow" "Vile Robe" "Holy Longsword" "Ornate Plate" "Sleek Jacket" "Massive Greathammer"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    MinimapIcon 0 Blue Diamond
+    PlayEffect Blue
+    PlayAlertSound 3 133
+
+Show # Trade base / ilvl 75+  / 2 sockets
+    AreaLevel >= 75
+    Rarity Normal Magic
+    Corrupted False
+    Mirrored False
+    ItemLevel >= 75
+    Sockets >= 2
+    BaseType == "Spectral Kris" "Dueling Wand" "Kamasan Tiara"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    MinimapIcon 0 Blue Diamond
+    PlayEffect Blue
+    PlayAlertSound 3 133
+
+Show # Trade base / ilvl 80+  / 3 sockets
+    AreaLevel >= 75
+    Rarity Normal Magic
+    Corrupted False
+    Mirrored False
+    ItemLevel >= 80
+    Sockets >= 3
+    BaseType == "Greatsword" "Warmonger Bow" "Slipstrike Vest" "Warlord Cuirass"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    MinimapIcon 0 Blue Diamond
+    PlayEffect Blue
+    PlayAlertSound 3 133
+
+Show # Trade base / ilvl 80+  / 2 sockets
+    AreaLevel >= 75
+    Rarity Normal Magic
+    Corrupted False
+    Mirrored False
+    ItemLevel >= 80
+    Sockets >= 2
+    BaseType == "Storm Dagger" "Ancestral Tiara" "Tasalian Greaves" "Tawhoan Tower Shield" "Sirenscale Gloves" "Massive Mitts" "Secured Wraps" "Sekhema Sandals"
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    MinimapIcon 0 Blue Diamond
+    PlayEffect Blue
+    PlayAlertSound 3 133
+
+Hide # Apply before the original socket, exotic and identified-mod exceptions
+    AreaLevel >= 75
+    Rarity Normal Magic
+    Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+    DisableDropSound True
+
+# End Kay T12
 
 #===============================================================================================================
 # [[0200]] Exotic Bases
@@ -752,8 +3162,8 @@ SetBackgroundColor 98 16 117 163
 PlayAlertSound 12 140
 Class == "Wands" "Staves"
 
-# Kay 1 Start - campaign and early maps
-# Based on Unstoppable Start / NeverSink, with Kay Gaming voice lines.
+# Chayula Trade / Conquerors of Wraeclast / 2026-12-14
+# Personal overlay on Unstoppable Start 1.0.0 (NeverSink).
 # Exotic bases, socket exceptions and identified modifiers take priority above.
 
 Show
@@ -779,7 +3189,7 @@ Show
     CustomAlertSoundOptional "Kay\Nani Nani.mp3" 126
 
 Show
-    Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+    Class == "Bows" "Quivers" "Rings" "Amulets" "Boots"
     Rarity Rare
     UnidentifiedItemTier >= 3
     SetFontSize 40
@@ -789,10 +3199,10 @@ Show
     MinimapIcon 2 Green Circle
     CustomAlertSoundOptional "Kay\Nani.mp3" 134
 
-
-
-
-
+Hide
+    Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+    Rarity Normal Magic Rare
+    DisableDropSound True
 
 # Rare Ruby is omitted by the original jewel rules. Keep all three colours.
 Show
@@ -868,7 +3278,6 @@ Show
     MinimapIcon 0 Red Star
     PlayEffect Red
     PlayAlertSound 6 300
-
 
 # End Chayula Trade
 
@@ -1992,6 +4401,15 @@ Show # %D7 $type->ut->magic $tier->j5c !exotics_ctier
 #===============================================================================================================
 # !! Waypoint c3.flasks.endgame : "Flasks (Endgame)" : "SalvageMisc"
 
+Hide # Kay crafting flasks
+    AreaLevel >= 65
+    ItemLevel >= 82
+    Rarity Normal Magic
+    BaseType == "Ultimate Life Flask" "Ultimate Mana Flask"
+    Mirrored False
+    Corrupted False
+    DisableDropSound True
+
 Show # %D5 $type->endgame->flasks $tier->toplevelqualityflasks
 	Mirrored False
 	Corrupted False
@@ -2015,18 +4433,18 @@ Show # %D5 $type->endgame->flasks $tier->toplevelflasks
 	SetBorderColor 245 175 0
 	SetBackgroundColor 10 60 40
 
-Show # %D1 $type->endgame->flasks $tier->earlymappinglifemana !typebased_flaskcharms
-	Mirrored False
-	Corrupted False
-
-	ItemLevel >= 65
-	Rarity Normal Magic
-	BaseType == "Ultimate Life Flask" "Ultimate Mana Flask"
-	AreaLevel >= 65
-	AreaLevel <= 69
-	SetFontSize 40
-	SetBorderColor 100 100 100
-	SetBackgroundColor 10 60 40
+#Show # %D1 $type->endgame->flasks $tier->earlymappinglifemana !typebased_flaskcharms
+#	Mirrored False
+#	Corrupted False
+#	Quality 0
+#	ItemLevel >= 65
+#	Rarity Normal Magic
+#	BaseType == "Ultimate Life Flask" "Ultimate Mana Flask"
+#	AreaLevel >= 65
+#	AreaLevel <= 67
+#	SetFontSize 40
+#	SetBorderColor 100 100 100
+#	SetBackgroundColor 10 60 40
 
 #===============================================================================================================
 # [[1000]] Endgame Charms
@@ -3234,7 +5652,7 @@ Show # %D4 $type->rr $tier->t3_other !gear_highlightedsize
 Hide # $type->hidelayer $tier->raresendgame
 	Rarity Rare
 	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
-	AreaLevel >= 70
+	AreaLevel >= 65
 	SetFontSize 18
 	SetBorderColor 0 0 0 0
 	SetBackgroundColor 20 20 0 0
@@ -3626,10 +6044,17 @@ Show # $type->jewels->generic $tier->anyrare !gear_jewelrare
 PlayAlertSound 2 82
     CustomAlertSoundOptional "Kay\Yoink.mp3" 141
 
+Hide # Kay map Emerald
+    AreaLevel >= 65
+    Class == "Jewels"
+    Rarity Normal Magic
+    BaseType == "Emerald"
+    DisableDropSound True
+
 Show # %H5 $type->jewels->generic $tier->anymagic !gear_jewelmagic
 	Rarity Normal Magic
 	Class == "Jewels"
-	BaseType == "Emerald" "Sapphire" "Ruby"
+	BaseType == "Emerald" "Sapphire"
 	SetFontSize 42
 	SetTextColor 0 70 255 255
 	SetBorderColor 0 70 255 255
@@ -4522,7 +6947,7 @@ Show # $type->waystones $tier->restex !utility_unknownitem
 Show # %D4 $type->currency->leveling $tier->jewellers !currency_c
 Class == "Stackable Currency"
 BaseType == "Lesser Jeweller's Orb" "Greater Jeweller's Orb"
-AreaLevel <= 69
+AreaLevel <= 63
 SetFontSize 44
 SetTextColor 0 0 0 255
 SetBorderColor 255 0 0 255
@@ -4547,7 +6972,7 @@ PlayAlertSound 2 141
 
 Show # %D4 $type->currency->leveling $tier->magic
 	Class == "Stackable Currency"
-	BaseType == "Orb of Augmentation" "Orb of Transmutation" "Artificer's Orb" "Blacksmith's Whetstone" "Armourer's Scrap" "Arcanist's Etcher" "Alchemy Shard" "Artificer's Shard" "Regal Shard" "Transmutation Shard"
+	BaseType == "Orb of Augmentation" "Orb of Transmutation" "Artificer's Orb" "Blacksmith's Whetstone"
 	AreaLevel <= 75
 	SetFontSize 35
 	SetTextColor 0 0 0 255
@@ -5492,6 +7917,11 @@ Show # $type->miscmapitemsextra $tier->trialkeyultimatumreward !fragments_a
 PlayAlertSound 1 97
     CustomAlertSoundOptional "Kay\Everything Dies.mp3" 141
 
+Hide # Kay map Djinn Barya
+    AreaLevel >= 65
+    BaseType == "Djinn Barya"
+    DisableDropSound True
+
 Hide # %HS4 $type->miscmapitemsextra $tier->trialkeysanctumtop !fragments_c
 ItemLevel >= 80
 BaseType == "Djinn Barya"
@@ -5540,6 +7970,12 @@ Show # %HS5 $type->miscmapitemsextra $tier->trialspecial !fragments_c
 PlayAlertSound 2 140
     CustomAlertSoundOptional "Kay\Everything Dies.mp3" 141
 
+Hide # Kay ordinary Ultimatum
+    AreaLevel >= 65
+    Rarity Normal
+    BaseType == "Inscribed Ultimatum"
+    DisableDropSound True
+
 Show # %HS4 $type->miscmapitemsextra $tier->trialkeyultimatumtop !fragments_c
 	ItemLevel >= 80
 	BaseType == "Inscribed Ultimatum"
@@ -5571,6 +8007,22 @@ SetTextColor 200 75 200 255
 SetBorderColor 200 75 200 255
 SetBackgroundColor 50 0 75
     CustomAlertSoundOptional "Kay\Ready.mp3" 113
+
+# Begin Kay whistle keys
+# ckaiba9 endgamus MNqaRoC0 / 2026-12-18. Numbers refer to the first line of each source rule.
+
+Show # Kay whistle 8486
+    AreaLevel >= 75
+    Class == "Vault Keys"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    PlayAlertSound 6 145
+
+# End Kay whistle keys
 
 Show # $type->miscmapitemsextra $tier->relickeyssafe !apex_stier
 	Class == "Vault Keys"
@@ -5692,13 +8144,13 @@ Show # %D5 $type->leveling->salvagable $tier->quality2flask !itemproperty_salvag
 #	SetFontSize 40
 #	SetBorderColor 180 180 180
 
-Show # %D3 $type->leveling->salvagable $tier->socketsothers !itemproperty_salvage2
-	Sockets > 0
-	Rarity Normal Magic
-	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
-	AreaLevel <= 64
-	SetFontSize 35
-	SetBorderColor 127 127 127
+#Show # %D3 $type->leveling->salvagable $tier->socketsothers !itemproperty_salvage2
+#	Sockets > 0
+#	Rarity Normal Magic
+#	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+#	AreaLevel <= 64
+#	SetFontSize 35
+#	SetBorderColor 127 127 127
 
 #===============================================================================================================
 # [[3400]] Leveling - Hide outdated leveling flasks
@@ -6213,7 +8665,7 @@ Show # %H4 $type->leveling->rare->remaining $tier->anythingact2 class == "body a
 
 Show # %H3 $type->leveling->rare->remaining $tier->any class == "body armours" "gloves" "boots" "helmets" "tower shields" "crest shields" "targes" "foci" "bucklers" "staves" "sceptres" "wands" "one hand maces" "spears" "one hand swords" "daggers" "traps" "quarterstaves" "two hand maces" "two hand swords" "bows" "crossbows" "talismans" "quivers" "amulets" "belts" "rings" !gear_weakrare1
 Rarity Rare
-AreaLevel <= 69
+AreaLevel <= 64
 SetFontSize 35
 SetBackgroundColor 35 35 35 240
 
@@ -6577,3 +9029,4 @@ Show # $type->anyremaining $tier->restex !utility_unknownitem
 	PlayAlertSound 3 300
 	PlayEffect Pink
 	MinimapIcon 0 Pink Pentagon
+
