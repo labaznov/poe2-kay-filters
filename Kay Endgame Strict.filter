@@ -27,19 +27,14 @@ Show
 
 # End Kay Chaos Orb
 
-# Begin Kay Rare Jewels 2.0.2
-Hide
-    AreaLevel >= 79
-    Class == "Jewels"
-    Rarity Rare
-    Identified False
-    DisableDropSound True
-
+# Begin Kay Rare Jewels 2.0.3
+# endgamus_stricter 1.0.3b | Unidentified rares use the original Kay pickup rules.
 Show
     AreaLevel >= 79
     BaseType == "Emerald" "Ruby" "Sapphire" "Time-Lost Emerald" "Time-Lost Ruby" "Time-Lost Sapphire"
     Class == "Jewels"
     Rarity Rare
+    Identified True
     TwiceCorrupted True
     SetFontSize 42
     SetTextColor 0 240 190 255
@@ -871,6 +866,7 @@ Hide
     BaseType == "Emerald" "Ruby" "Sapphire"
     Class == "Jewels"
     Rarity Rare
+    Identified True
     DisableDropSound True
 
 # End Kay Rare Jewels
