@@ -3401,6 +3401,92 @@ Show # Crafting bases / ilvl 80+ / 2 sockets
     PlayEffect Blue
     PlayAlertSound 3 133
 
+# Begin Kay Pickup 2.1
+Show
+    AreaLevel >= 79
+    BaseType == "Ancestral Tiara" "Dueling Wand" "Obliterator Bow" "Primed Quiver" "Rattling Sceptre" "Sleek Jacket" "Vile Robe" "Visceral Quiver" "Warbow" "Withered Wand"
+    Rarity Rare
+    Identified False
+    Corrupted False
+    Mirrored False
+    ItemLevel >= 79
+    UnidentifiedItemTier >= 4
+    SetFontSize 44
+    SetTextColor 255 245 135
+    SetBackgroundColor 52 24 78
+    SetBorderColor 206 151 255
+    MinimapIcon 1 Purple Diamond
+    PlayEffect Purple Temp
+    PlayAlertSound 2 120
+    CustomAlertSoundOptional "Kay\Nani Nani.mp3" 126
+
+Show
+    AreaLevel >= 79
+    BaseType == "Ancestral Tiara" "Dueling Wand" "Rattling Sceptre" "Vile Robe" "Visceral Quiver" "Warbow" "Withered Wand"
+    Rarity Rare
+    Identified False
+    Corrupted False
+    Mirrored False
+    ItemLevel >= 79
+    UnidentifiedItemTier >= 3
+    SetFontSize 40
+    SetTextColor 255 245 135
+    SetBackgroundColor 0 52 38
+    SetBorderColor 73 210 151
+    MinimapIcon 2 Green Circle
+    CustomAlertSoundOptional "Kay\Nani.mp3" 134
+
+Show
+    AreaLevel >= 79
+    BaseType == "Daggerfoot Shoes" "Drakeskin Boots" "Sandsworn Sandals" "Sekhema Sandals"
+    Rarity Rare
+    Identified False
+    Corrupted False
+    Mirrored False
+    ItemLevel >= 82
+    UnidentifiedItemTier >= 4
+    SetFontSize 44
+    SetTextColor 255 245 135
+    SetBackgroundColor 52 24 78
+    SetBorderColor 206 151 255
+    MinimapIcon 1 Purple Diamond
+    PlayEffect Purple Temp
+    PlayAlertSound 2 120
+    CustomAlertSoundOptional "Kay\Nani Nani.mp3" 126
+
+Show
+    AreaLevel >= 79
+    BaseType == "Daggerfoot Shoes" "Sekhema Sandals"
+    Rarity Rare
+    Identified False
+    Corrupted False
+    Mirrored False
+    ItemLevel >= 82
+    UnidentifiedItemTier >= 3
+    SetFontSize 40
+    SetTextColor 255 245 135
+    SetBackgroundColor 0 52 38
+    SetBorderColor 73 210 151
+    MinimapIcon 2 Green Circle
+    CustomAlertSoundOptional "Kay\Nani.mp3" 134
+
+Show
+    AreaLevel >= 79
+    BaseType == "Gold Amulet" "Gold Ring" "Solar Amulet"
+    Rarity Normal
+    Corrupted False
+    Mirrored False
+    ItemLevel >= 82
+    SetFontSize 42
+    SetTextColor 0 240 190 255
+    SetBorderColor 0 240 190 255
+    SetBackgroundColor 0 75 30 255
+    MinimapIcon 0 Blue Diamond
+    PlayEffect Blue
+    PlayAlertSound 3 133
+
+# End Kay Pickup
+
 Hide # Stop the previous single-mod, socket and tier rules for these classes
     AreaLevel >= 79
     Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
@@ -4100,6 +4186,109 @@ Show
     SetBorderColor 73 210 151
     MinimapIcon 2 Green Circle
     CustomAlertSoundOptional "Kay\Nani.mp3" 134
+
+# Begin Kay Appraisal 2.1
+Show
+    AreaLevel >= 79
+    BaseType == "Gold Amulet" "Gold Ring" "Solar Amulet"
+    Rarity Rare
+    Corrupted False
+    Mirrored False
+    Identified False
+    UnidentifiedItemTier >= 2
+    SetFontSize 40
+    SetTextColor 255 245 135
+    SetBackgroundColor 0 52 38
+    SetBorderColor 73 210 151
+    MinimapIcon 2 Green Circle
+    CustomAlertSoundOptional "Kay\Nani.mp3" 134
+
+Show
+    AreaLevel >= 79
+    BaseType == "Breach Ring"
+    Rarity Rare
+    Corrupted False
+    Mirrored False
+    Identified False
+    SetFontSize 40
+    SetTextColor 255 245 135
+    SetBackgroundColor 0 52 38
+    SetBorderColor 73 210 151
+    MinimapIcon 2 Green Circle
+    CustomAlertSoundOptional "Kay\Nani.mp3" 134
+
+Show
+    AreaLevel >= 79
+    Class == "Amulets"
+    Rarity Rare
+    Corrupted False
+    Mirrored False
+    Identified True
+    HasExplicitMod >=1 "of the Fletcher" "of Dueling" "of the Despot" "of the Enchanter"
+    HasExplicitMod >=1 "Virile" "Athlete's" "Dauntless" "Indomitable" "Unassailable"
+    SetBorderColor 220 50 150 255
+    SetTextColor 255 255 255 255
+    SetFontSize 45
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    SetBackgroundColor 98 16 117 163
+    PlayAlertSound 12 140
+
+Show
+    AreaLevel >= 79
+    Class == "Rings"
+    Rarity Rare
+    Corrupted False
+    Mirrored False
+    Identified True
+    HasExplicitMod >=1 "Virile"
+    HasExplicitMod >=1 "of the Volcano" "of Magma" "of Tzteosh"
+    HasExplicitMod >=1 "of the Polar Bear" "of the Ice" "of Haast"
+    SetBorderColor 220 50 150 255
+    SetTextColor 255 255 255 255
+    SetFontSize 45
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    SetBackgroundColor 98 16 117 163
+    PlayAlertSound 12 140
+
+Show
+    AreaLevel >= 79
+    Class == "Rings"
+    Rarity Rare
+    Corrupted False
+    Mirrored False
+    Identified True
+    HasExplicitMod >=1 "Virile"
+    HasExplicitMod >=1 "of the Volcano" "of Magma" "of Tzteosh"
+    HasExplicitMod >=1 "of the Maelstrom" "of the Lightning" "of Ephij"
+    SetBorderColor 220 50 150 255
+    SetTextColor 255 255 255 255
+    SetFontSize 45
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    SetBackgroundColor 98 16 117 163
+    PlayAlertSound 12 140
+
+Show
+    AreaLevel >= 79
+    Class == "Rings"
+    Rarity Rare
+    Corrupted False
+    Mirrored False
+    Identified True
+    HasExplicitMod >=1 "Virile"
+    HasExplicitMod >=1 "of the Polar Bear" "of the Ice" "of Haast"
+    HasExplicitMod >=1 "of the Maelstrom" "of the Lightning" "of Ephij"
+    SetBorderColor 220 50 150 255
+    SetTextColor 255 255 255 255
+    SetFontSize 45
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    SetBackgroundColor 98 16 117 163
+    PlayAlertSound 12 140
+
+# End Kay Appraisal
 
 Hide
     Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
